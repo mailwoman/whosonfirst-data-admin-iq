@@ -9,7 +9,20 @@
     "geom:bbox":"44.84266,35.51562,44.84266,35.51562",
     "geom:latitude":35.51562,
     "geom:longitude":44.84266,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"97416",
+    "gn:asciiname":"Shurash",
+    "gn:country_code":"IQ",
+    "gn:dem":686,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631406,
+    "gn:latitude":35.51562,
+    "gn:longitude":44.84266,
+    "gn:modification_date":"2026-04-23",
+    "gn:name":"Sh\u016brash",
     "gn:population":29960,
+    "gn:timezone":"Asia/Baghdad",
     "iso:country":"IQ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562745 (Chamchamal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631406"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093010,
-    "wof:lastmodified":1795747414,
+    "wof:lastmodified":1795932615,
     "wof:name":"Sh\u016brash",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",
