@@ -27,6 +27,12 @@
     "lbl:bbox":"43.83665,34.13693,43.87665,34.17693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685595082940: \"76b30ceb-b66a-4cd4-9bd9-fd0753c99708\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6782678
+        "gn:id":6782678,
+        "ovtr:id":"76b30ceb-b66a-4cd4-9bd9-fd0753c99708"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f15294ccdd96b936a3b554372b59805e",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309687981,
-    "wof:lastmodified":1566714934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat ad Dahiri",
     "wof:parent_id":1108562799,
     "wof:placetype":"locality",

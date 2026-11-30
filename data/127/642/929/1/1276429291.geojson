@@ -27,6 +27,12 @@
     "lbl:bbox":"44.56733,36.72639,44.60733,36.76639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092597082236: \"70d06224-33cd-4c10-8827-8e2f1bd97799\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8473503
+        "gn:id":8473503,
+        "ovtr:id":"70d06224-33cd-4c10-8827-8e2f1bd97799"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0371c034123628125c5e6f3954b614f4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276429291,
-    "wof:lastmodified":1566714334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seri Berdi",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

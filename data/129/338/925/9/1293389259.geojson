@@ -27,6 +27,12 @@
     "lbl:bbox":"45.26028,35.36956,45.30028,35.40956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203292520324: \"d6bc6b51-e138-4c09-b245-56c3e84cd1d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96196
+        "gn:id":96196,
+        "ovtr:id":"d6bc6b51-e138-4c09-b245-56c3e84cd1d9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"de1d3e7e04ea6fa2088678be64eb3d6a",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293389259,
-    "wof:lastmodified":1566714133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haldarah",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

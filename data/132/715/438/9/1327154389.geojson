@@ -27,6 +27,12 @@
     "lbl:bbox":"42.83356,36.71431,42.87356,36.75431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388704640461: \"1f333ec7-d68d-47d0-9682-c1e70806a293\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94262
+        "gn:id":94262,
+        "ovtr:id":"1f333ec7-d68d-47d0-9682-c1e70806a293"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e45caa5515e72e57595cef73bc06280b",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327154389,
-    "wof:lastmodified":1566713836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kujik",
     "wof:parent_id":1108562637,
     "wof:placetype":"locality",

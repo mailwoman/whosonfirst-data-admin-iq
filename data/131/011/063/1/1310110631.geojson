@@ -27,6 +27,12 @@
     "lbl:bbox":"44.56531,36.353,44.60531,36.393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197373638914: \"4ba04d41-5405-4293-9855-cb9e00af7b70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446296
+        "gn:id":446296,
+        "ovtr:id":"4ba04d41-5405-4293-9855-cb9e00af7b70"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d77550bd774b61898ad3aa3605e5250f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310110631,
-    "wof:lastmodified":1566714790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zikhan",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

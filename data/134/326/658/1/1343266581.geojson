@@ -27,6 +27,12 @@
     "lbl:bbox":"44.97966,34.91845,45.01966,34.95845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254407083413: \"f833c083-79c0-4e41-abac-65b6be96fafe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92769
+        "gn:id":92769,
+        "ovtr:id":"f833c083-79c0-4e41-abac-65b6be96fafe"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ba8206b4077de36a3a22feeeadba1530",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343266581,
-    "wof:lastmodified":1566714104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirah Mawni",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

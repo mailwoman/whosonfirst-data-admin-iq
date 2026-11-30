@@ -27,6 +27,12 @@
     "lbl:bbox":"43.70756,36.85844,43.74756,36.89844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197101093865: \"df857963-cdc9-4b03-9e72-e7467bbcb831\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445851
+        "gn:id":445851,
+        "ovtr:id":"df857963-cdc9-4b03-9e72-e7467bbcb831"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7c992c6eef7ee2a5bcbf2abcf554c0bf",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343735445,
-    "wof:lastmodified":1566714094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barmawi",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

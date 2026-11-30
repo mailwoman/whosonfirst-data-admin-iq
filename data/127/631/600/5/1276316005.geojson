@@ -27,6 +27,12 @@
     "lbl:bbox":"43.17134,36.10272,43.21134,36.14272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180853883782: \"7925ee20-b2c8-4282-b989-118c1185bdc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6860559
+        "gn:id":6860559,
+        "ovtr:id":"7925ee20-b2c8-4282-b989-118c1185bdc8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6c5a301b6c3180bada360484a2362f20",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276316005,
-    "wof:lastmodified":1566714447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat al Kharrar",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

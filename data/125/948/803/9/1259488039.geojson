@@ -27,6 +27,12 @@
     "lbl:bbox":"45.18794,35.54116,45.22794,35.58116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249689826863: \"2bc7d868-d93e-4e2e-95f7-649e0f69e7e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92218
+        "gn:id":92218,
+        "ovtr:id":"2bc7d868-d93e-4e2e-95f7-649e0f69e7e0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d8941e8c1d66c0f27a7b461c8b1b7fb3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259488039,
-    "wof:lastmodified":1566715180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qushah Qayah",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

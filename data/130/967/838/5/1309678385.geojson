@@ -27,6 +27,12 @@
     "lbl:bbox":"44.5661,34.77523,44.6061,34.81523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529017084870: \"dcc8fd99-f03b-4362-be30-ea6c9215dd95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97898
+        "gn:id":97898,
+        "ovtr:id":"dcc8fd99-f03b-4362-be30-ea6c9215dd95"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2394f2521fc9e319ccba17b89bfad680",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309678385,
-    "wof:lastmodified":1566714939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barawjali",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

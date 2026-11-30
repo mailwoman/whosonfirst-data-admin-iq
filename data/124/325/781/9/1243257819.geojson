@@ -27,6 +27,12 @@
     "lbl:bbox":"45.69355,34.89376,45.73355,34.93376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859065553994: \"62498d65-4e54-4676-8e37-24c53c5652f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94514
+        "gn:id":94514,
+        "ovtr:id":"62498d65-4e54-4676-8e37-24c53c5652f2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"749aa2f84a91e1c96720a9270dd7b8e8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243257819,
-    "wof:lastmodified":1566715064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaz Kini",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

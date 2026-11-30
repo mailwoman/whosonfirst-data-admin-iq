@@ -27,6 +27,12 @@
     "lbl:bbox":"43.49556,32.55757,43.53556,32.59757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646149950724: \"59778576-87ae-4fa8-85fb-defb9cd1a5e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92314
+        "gn:id":92314,
+        "ovtr:id":"59778576-87ae-4fa8-85fb-defb9cd1a5e7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"68e2f42ede5c48d6197eaf3a2ca87f3d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344237101,
-    "wof:lastmodified":1566713994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Albu Mutlaq",
     "wof:parent_id":1108562671,
     "wof:placetype":"locality",

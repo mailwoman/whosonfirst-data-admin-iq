@@ -27,6 +27,12 @@
     "lbl:bbox":"45.09647,35.76777,45.13647,35.80777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096795383457: \"5e385fe7-d7e3-4946-aded-0fbce9bfc35a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93202
+        "gn:id":93202,
+        "ovtr:id":"5e385fe7-d7e3-4946-aded-0fbce9bfc35a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6a207f07704d3ba338b3ec61b92ab3c0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326634959,
-    "wof:lastmodified":1566713896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mighagh",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",

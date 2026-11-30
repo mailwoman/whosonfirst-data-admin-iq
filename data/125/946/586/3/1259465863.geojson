@@ -27,6 +27,12 @@
     "lbl:bbox":"42.42694,36.62333,42.46694,36.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591720293931: \"756cdab8-f875-4e2f-b54e-cde2b497cf9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":384787
+        "gn:id":384787,
+        "ovtr:id":"756cdab8-f875-4e2f-b54e-cde2b497cf9c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d4e34ab10cbd9656b524e58356852406",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259465863,
-    "wof:lastmodified":1566715191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Amlah",
     "wof:parent_id":1108562635,
     "wof:placetype":"locality",

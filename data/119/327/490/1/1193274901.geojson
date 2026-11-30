@@ -27,6 +27,12 @@
     "lbl:bbox":"45.34981,35.81099,45.38981,35.85099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067134024511: \"d8380ed9-b7e3-47e7-bf25-5216c5e4a6e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89984
+        "gn:id":89984,
+        "ovtr:id":"d8380ed9-b7e3-47e7-bf25-5216c5e4a6e7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2b8be17928f60a3dca7024e2c57d677b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193274901,
-    "wof:lastmodified":1566714646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulaghlu",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

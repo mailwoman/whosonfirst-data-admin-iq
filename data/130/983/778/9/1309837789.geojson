@@ -27,6 +27,12 @@
     "lbl:bbox":"45.04742,35.17769,45.08742,35.21769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161298774000: \"cae9d5c7-e564-47af-b64b-0b1e7c4ceba3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93427
+        "gn:id":93427,
+        "ovtr:id":"cae9d5c7-e564-47af-b64b-0b1e7c4ceba3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c68a9f70e1acab2ba423eb2e1a09e349",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1309837789,
-    "wof:lastmodified":1566714917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mshikiban",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

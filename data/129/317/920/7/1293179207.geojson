@@ -27,6 +27,12 @@
     "lbl:bbox":"43.6072,35.94704,43.6472,35.98704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387811089863: \"1b8d7b46-672c-43e2-aab7-0d2465eab559\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91268
+        "gn:id":91268,
+        "ovtr:id":"1b8d7b46-672c-43e2-aab7-0d2465eab559"
     },
     "wof:country":"IQ",
     "wof:geomhash":"22692f0b6cda4929eb14fad6583dfcff",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293179207,
-    "wof:lastmodified":1566714280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sayyid 'Ubayd",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

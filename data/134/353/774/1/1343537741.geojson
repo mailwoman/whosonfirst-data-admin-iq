@@ -27,6 +27,12 @@
     "lbl:bbox":"44.27901,35.00315,44.31901,35.04315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483908906362: \"a6dd61a0-fcf0-432c-8340-0272c5a0bdf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95942
+        "gn:id":95942,
+        "ovtr:id":"a6dd61a0-fcf0-432c-8340-0272c5a0bdf7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"59b41fb5d1afaebec2275120b6d7d510",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343537741,
-    "wof:lastmodified":1566713956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ha'shishah",
     "wof:parent_id":1108562775,
     "wof:placetype":"locality",

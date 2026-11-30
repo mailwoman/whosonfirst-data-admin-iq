@@ -27,6 +27,12 @@
     "lbl:bbox":"44.90577,35.28592,44.94577,35.32592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331364160655: \"7784d61e-d830-4711-b527-7f28a6969c38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331596
+        "gn:id":7331596,
+        "ovtr:id":"7784d61e-d830-4711-b527-7f28a6969c38"
     },
     "wof:country":"IQ",
     "wof:geomhash":"339b45165aff17697f7a3b1ef5a30974",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226265429,
-    "wof:lastmodified":1566715294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakr Bajlan",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

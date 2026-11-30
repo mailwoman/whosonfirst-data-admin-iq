@@ -27,6 +27,12 @@
     "lbl:bbox":"44.75765,35.41439,44.79765,35.45439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937484713199: \"aa039eca-9b5f-4e6a-831c-cadf5dadf733\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92409
+        "gn:id":92409,
+        "ovtr:id":"aa039eca-9b5f-4e6a-831c-cadf5dadf733"
     },
     "wof:country":"IQ",
     "wof:geomhash":"58799c841dcd599158deac40bdc7e394",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326701693,
-    "wof:lastmodified":1566713878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Ways",
     "wof:parent_id":1108562775,
     "wof:placetype":"locality",

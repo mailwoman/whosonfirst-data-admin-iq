@@ -27,6 +27,12 @@
     "lbl:bbox":"43.84886,36.74878,43.88886,36.78878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646550119958: \"b04317dc-b234-4060-84f9-fc18e449a4df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8659342
+        "gn:id":8659342,
+        "ovtr:id":"b04317dc-b234-4060-84f9-fc18e449a4df"
     },
     "wof:country":"IQ",
     "wof:geomhash":"bbf1764db8cc113c17d33bb421c3b382",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344127247,
-    "wof:lastmodified":1566713986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khrpa Zebari",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

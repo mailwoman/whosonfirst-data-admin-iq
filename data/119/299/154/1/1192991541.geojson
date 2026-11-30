@@ -27,6 +27,12 @@
     "lbl:bbox":"43.41081,36.34557,43.45081,36.38557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721008051015: \"83a0aa78-498e-4476-8af8-b711feda7286\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97876
+        "gn:id":97876,
+        "ovtr:id":"83a0aa78-498e-4476-8af8-b711feda7286"
     },
     "wof:country":"IQ",
     "wof:geomhash":"61a92c18c2c12dc38f515fa664a65336",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1192991541,
-    "wof:lastmodified":1566714643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Basakhrah",
     "wof:parent_id":1108562631,
     "wof:placetype":"locality",

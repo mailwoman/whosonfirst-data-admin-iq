@@ -27,6 +27,12 @@
     "lbl:bbox":"42.1047,36.20651,42.1447,36.24651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925613751692: \"8c16a59f-d8f7-4878-bf06-1a797f78b0f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383555
+        "gn:id":383555,
+        "ovtr:id":"8c16a59f-d8f7-4878-bf06-1a797f78b0f0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7051c0edccb57bd08d6850efdb423d3b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276948077,
-    "wof:lastmodified":1566714360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marus Asibayah - Ash Sharqiyah",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

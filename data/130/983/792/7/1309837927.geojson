@@ -27,6 +27,12 @@
     "lbl:bbox":"45.51714,35.6796,45.55714,35.7196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102699536451: \"aa327d5c-8832-41ed-af69-587d37a76740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92675
+        "gn:id":92675,
+        "ovtr:id":"aa327d5c-8832-41ed-af69-587d37a76740"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3e6a9da8b12347e49ffa7dac4ae93bbd",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1309837927,
-    "wof:lastmodified":1566714918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mujamma' Qala Chuwalan",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

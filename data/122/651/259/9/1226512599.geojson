@@ -27,6 +27,12 @@
     "lbl:bbox":"44.17332,36.66274,44.21332,36.70274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793391415238: \"b58ecaa5-c803-4f83-ba7b-18dcf132be79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446650
+        "gn:id":446650,
+        "ovtr:id":"b58ecaa5-c803-4f83-ba7b-18dcf132be79"
     },
     "wof:country":"IQ",
     "wof:geomhash":"01258a2c5cb972fb1cd782f4e4ec90b2",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226512599,
-    "wof:lastmodified":1566715324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galuk Mam Sak",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

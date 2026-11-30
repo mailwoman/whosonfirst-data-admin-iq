@@ -27,6 +27,12 @@
     "lbl:bbox":"43.77112,36.49788,43.81112,36.53788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270298307749: \"e9a2be5e-9a68-46c5-9114-e5353cd816cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664924
+        "gn:id":8664924,
+        "ovtr:id":"e9a2be5e-9a68-46c5-9114-e5353cd816cb"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3c4537ade8cd938028aec1f1efebccde",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243050833,
-    "wof:lastmodified":1566715088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barewan Kichke",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"42.64318,35.98385,42.68318,36.02385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485139968434: \"57e147c0-b6e5-44ca-bc28-98cf6b2cd5b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383533
+        "gn:id":383533,
+        "ovtr:id":"57e147c0-b6e5-44ca-bc28-98cf6b2cd5b7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e4dd77c5af5739479a886fe71a4da337",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360268203,
-    "wof:lastmodified":1566714894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umghalkah ash Shamaliyah",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

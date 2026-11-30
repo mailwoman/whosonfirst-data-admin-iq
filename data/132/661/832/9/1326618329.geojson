@@ -27,6 +27,12 @@
     "lbl:bbox":"43.72789,36.21975,43.76789,36.25975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770586921885: \"a9f81d4c-0879-4409-957c-cec685c43d06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7018398
+        "gn:id":7018398,
+        "ovtr:id":"a9f81d4c-0879-4409-957c-cec685c43d06"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b4adcb70ad5ffeb4943ab3995528a799",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326618329,
-    "wof:lastmodified":1566713817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalok",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

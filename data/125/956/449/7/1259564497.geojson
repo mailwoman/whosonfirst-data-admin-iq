@@ -27,6 +27,12 @@
     "lbl:bbox":"44.49814,36.68014,44.53814,36.72014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495027252093: \"4467a4eb-47c4-407b-b9a5-3c5889521d19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470530
+        "gn:id":8470530,
+        "ovtr:id":"4467a4eb-47c4-407b-b9a5-3c5889521d19"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8ed433176b2b73b626729da321152401",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259564497,
-    "wof:lastmodified":1566715238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xatunawa",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

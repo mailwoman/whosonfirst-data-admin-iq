@@ -27,6 +27,12 @@
     "lbl:bbox":"43.14476,36.71962,43.18476,36.75962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518083606414: \"d6549de9-f970-4f42-8503-27234cee2539\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445611
+        "gn:id":445611,
+        "ovtr:id":"d6549de9-f970-4f42-8503-27234cee2539"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3a9d1fe856f1e6c62641eb38f729c70d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293572155,
-    "wof:lastmodified":1566714219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirsafah",
     "wof:parent_id":1108562629,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"47.82305,30.45285,47.86305,30.49285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361555719311: \"cdd3323b-7b96-43d0-9081-e4b5d062d949\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":387261
+        "gn:id":387261,
+        "ovtr:id":"cdd3323b-7b96-43d0-9081-e4b5d062d949"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2cd97bf671dd096910bd70aac868737d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293402949,
-    "wof:lastmodified":1566714193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Umm ash Shu`aj",
     "wof:parent_id":1108562735,
     "wof:placetype":"locality",

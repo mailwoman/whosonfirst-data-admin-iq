@@ -27,6 +27,12 @@
     "lbl:bbox":"44.21063,33.96169,44.25063,34.00169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790911148028: \"0bc52ddc-7db9-438e-abc8-5c0130ca6a65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6805252
+        "gn:id":6805252,
+        "ovtr:id":"0bc52ddc-7db9-438e-abc8-5c0130ca6a65"
     },
     "wof:country":"IQ",
     "wof:geomhash":"02ad8350f0144fbe05ebb97ccce6a628",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226118343,
-    "wof:lastmodified":1566715310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibrahim Taha",
     "wof:parent_id":421180939,
     "wof:placetype":"locality",

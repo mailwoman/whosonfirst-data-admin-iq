@@ -27,6 +27,12 @@
     "lbl:bbox":"44.25839,35.3747,44.29839,35.4147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726366468755: \"441b077a-48fa-44ea-8b0d-d0001b2c0264\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90440
+        "gn:id":90440,
+        "ovtr:id":"441b077a-48fa-44ea-8b0d-d0001b2c0264"
     },
     "wof:country":"IQ",
     "wof:geomhash":"59655fea03f53884fc78f12956160402",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310487919,
-    "wof:lastmodified":1566714731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tupzawah",
     "wof:parent_id":421199293,
     "wof:placetype":"locality",

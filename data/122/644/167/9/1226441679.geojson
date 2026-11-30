@@ -27,6 +27,12 @@
     "lbl:bbox":"45.74437,35.31036,45.78437,35.35036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726733189027: \"7aef2d28-ab35-46ea-9f27-89ebd25ff2d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445932
+        "gn:id":445932,
+        "ovtr:id":"7aef2d28-ab35-46ea-9f27-89ebd25ff2d6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"512fa078b7378ca7a79d78e52dce98ba",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1226441679,
-    "wof:lastmodified":1566715285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibrahim Karim",
     "wof:parent_id":1108562767,
     "wof:placetype":"locality",

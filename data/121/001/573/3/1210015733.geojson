@@ -27,6 +27,12 @@
     "lbl:bbox":"44.89519,36.41129,44.93519,36.45129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949617628841: \"7cd0da37-25f7-494f-8efb-c1cc2ba4842a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429297
+        "gn:id":8429297,
+        "ovtr:id":"7cd0da37-25f7-494f-8efb-c1cc2ba4842a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5ad9ce3ee5d2f52bd77b6a1fffe2f739",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1210015733,
-    "wof:lastmodified":1566714605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xewbiyan",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

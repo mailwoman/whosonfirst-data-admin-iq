@@ -27,6 +27,12 @@
     "lbl:bbox":"45.05081,35.05198,45.09081,35.09198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552485086661: \"4b536c85-b5cd-4ad3-983a-f685588c62a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -82,7 +88,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90617
+        "gn:id":90617,
+        "ovtr:id":"4b536c85-b5cd-4ad3-983a-f685588c62a3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8fb0a5b2c28307592b08d2d6e5911120",
@@ -96,7 +103,7 @@
         }
     ],
     "wof:id":1259902643,
-    "wof:lastmodified":1566715175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibir",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

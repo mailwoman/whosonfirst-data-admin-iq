@@ -27,6 +27,12 @@
     "lbl:bbox":"45.37867,35.91028,45.41867,35.95028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281448693189: \"b0a8ee80-dbb4-4a9b-93ff-56d910df8f07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89453
+        "gn:id":89453,
+        "ovtr:id":"b0a8ee80-dbb4-4a9b-93ff-56d910df8f07"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2bf2788efde9d4e9432e218a88101d81",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1327430815,
-    "wof:lastmodified":1566713911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zazah Bi",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.78604,36.40596,43.82604,36.44596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012946812965: \"cc143bda-1789-45ab-83e6-06de406e476a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445494
+        "gn:id":445494,
+        "ovtr:id":"cc143bda-1789-45ab-83e6-06de406e476a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"244353cd50edaf89a80627447dfa0419",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327407157,
-    "wof:lastmodified":1566713833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dahlari",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.78986,35.44596,45.82986,35.48596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618774060547: \"a1b16248-fe7e-4268-9cde-d3aca5a3ae05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":417310
+        "gn:id":417310,
+        "ovtr:id":"a1b16248-fe7e-4268-9cde-d3aca5a3ae05"
     },
     "wof:country":"IQ",
     "wof:geomhash":"692e8f72d87740b849b399252141bc34",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1209720433,
-    "wof:lastmodified":1566714599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayin Dawl",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

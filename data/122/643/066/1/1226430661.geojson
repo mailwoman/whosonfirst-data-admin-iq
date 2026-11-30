@@ -27,6 +27,12 @@
     "lbl:bbox":"44.57295,36.814,44.61295,36.854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416313296367: \"a31ce429-068d-45ac-a11c-3ff2b9c0a0fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8558615
+        "gn:id":8558615,
+        "ovtr:id":"a31ce429-068d-45ac-a11c-3ff2b9c0a0fb"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e0d702c20f9f986eb5af55c9070d7088",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226430661,
-    "wof:lastmodified":1566715284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dostana",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

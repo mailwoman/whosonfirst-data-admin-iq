@@ -27,6 +27,12 @@
     "lbl:bbox":"45.69262,35.4112,45.73262,35.4512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585755347889: \"2ed0309a-4988-458a-8d69-bb34b8aeee6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91076
+        "gn:id":91076,
+        "ovtr:id":"2ed0309a-4988-458a-8d69-bb34b8aeee6d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"044db991b0aa4c127b3f91cd15341d19",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1243362779,
-    "wof:lastmodified":1566714980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khirbat Shari Kawi",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

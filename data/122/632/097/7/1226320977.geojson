@@ -27,6 +27,12 @@
     "lbl:bbox":"44.5557,36.44737,44.5957,36.48737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259279708248: \"a98420fb-0958-4cec-b2f9-201db9d17cd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429819
+        "gn:id":8429819,
+        "ovtr:id":"a98420fb-0958-4cec-b2f9-201db9d17cd6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"623e20b8048b7caccb3e098492dfb384",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226320977,
-    "wof:lastmodified":1566715337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gore Sher",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

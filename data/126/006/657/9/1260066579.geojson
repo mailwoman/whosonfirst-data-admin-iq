@@ -26,6 +26,12 @@
     "lbl:bbox":"44.11162,35.72929,44.15162,35.76929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658420461269: \"41e60126-ba9d-43b1-b879-0c43e939ad4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383722
+        "gn:id":383722,
+        "ovtr:id":"41e60126-ba9d-43b1-b879-0c43e939ad4c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5ae90e57a09d63b6e63963f2e8e64114",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260066579,
-    "wof:lastmodified":1566714682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qayah Bashi",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

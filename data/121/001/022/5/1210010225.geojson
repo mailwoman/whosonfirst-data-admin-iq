@@ -27,6 +27,12 @@
     "lbl:bbox":"45.00085,34.45698,45.04085,34.49698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136314916323: \"a507d7f9-5879-44e8-b9a9-d92c6507231d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90310
+        "gn:id":90310,
+        "ovtr:id":"a507d7f9-5879-44e8-b9a9-d92c6507231d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f54e20aeaff2f5aeb09cc1a7779ec9b8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1210010225,
-    "wof:lastmodified":1566714604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapah `Ali",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

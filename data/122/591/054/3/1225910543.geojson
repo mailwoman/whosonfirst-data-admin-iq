@@ -27,6 +27,12 @@
     "lbl:bbox":"44.7076,34.80011,44.7476,34.84011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240801892837: \"3e45e5a8-0408-4120-a27d-092cbd884778\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6879490
+        "gn:id":6879490,
+        "ovtr:id":"3e45e5a8-0408-4120-a27d-092cbd884778"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9796558f81818e3500a9fb09c947b80c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225910543,
-    "wof:lastmodified":1566715356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balkanat Sadah",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

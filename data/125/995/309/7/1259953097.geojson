@@ -27,6 +27,12 @@
     "lbl:bbox":"43.72926,36.55535,43.76926,36.59535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233636328484: \"6a569936-cb5c-4280-a500-6211ba5474bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445649
+        "gn:id":445649,
+        "ovtr:id":"6a569936-cb5c-4280-a500-6211ba5474bc"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3465e178d620724f1966068f17a0afc1",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1259953097,
-    "wof:lastmodified":1566715219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dirbistan al 'Ulya",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

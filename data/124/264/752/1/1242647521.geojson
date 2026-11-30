@@ -27,6 +27,12 @@
     "lbl:bbox":"43.74058,36.54467,43.78058,36.58467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962430808338: \"65758498-c212-40cc-8b52-48afbeba0a04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90094
+        "gn:id":90094,
+        "ovtr:id":"65758498-c212-40cc-8b52-48afbeba0a04"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0db4e3b7df046a9c5ef033dd90340634",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1242647521,
-    "wof:lastmodified":1566715116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarukani Tawbzawah",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

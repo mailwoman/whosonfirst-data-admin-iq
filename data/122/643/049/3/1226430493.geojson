@@ -27,6 +27,12 @@
     "lbl:bbox":"43.81103,36.11367,43.85103,36.15367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191552157474: \"5ebcf4f3-e9e8-4f7d-ab50-a2e1bc471fde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7018285
+        "gn:id":7018285,
+        "ovtr:id":"5ebcf4f3-e9e8-4f7d-ab50-a2e1bc471fde"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ba62da85fd01abdbe6f5f31a4ddb543a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226430493,
-    "wof:lastmodified":1566715282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarimjah",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

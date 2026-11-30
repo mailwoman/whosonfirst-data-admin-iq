@@ -27,6 +27,12 @@
     "lbl:bbox":"42.90763,37.04743,42.94763,37.08743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325215454220: \"4f6ba556-f902-4664-8fa0-e4c7d0d0b11a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446066
+        "gn:id":446066,
+        "ovtr:id":"4f6ba556-f902-4664-8fa0-e4c7d0d0b11a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cded2d44dd4e8a3ea6cb25f35d667f73",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1343843431,
-    "wof:lastmodified":1566714007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saravkay",
     "wof:parent_id":421204025,
     "wof:placetype":"locality",

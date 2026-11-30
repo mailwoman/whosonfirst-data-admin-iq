@@ -27,6 +27,12 @@
     "lbl:bbox":"44.71198,36.56331,44.75198,36.60331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817617768974: \"45419695-c16d-431b-a480-ab959338f2f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8428974
+        "gn:id":8428974,
+        "ovtr:id":"45419695-c16d-431b-a480-ab959338f2f9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d132b6f438287797b4ac93be8fe9a24f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277057491,
-    "wof:lastmodified":1566714379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bane Sarde",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

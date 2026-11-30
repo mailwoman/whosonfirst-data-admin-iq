@@ -27,6 +27,12 @@
     "lbl:bbox":"43.36558,36.43334,43.40558,36.47334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090123521587: \"1b824a5f-8fa2-487a-ae29-0c29e227066b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6860803
+        "gn:id":6860803,
+        "ovtr:id":"1b824a5f-8fa2-487a-ae29-0c29e227066b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e9c2fe728bed23413c0e355edbf25a83",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327307069,
-    "wof:lastmodified":1566713769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aji Juq",
     "wof:parent_id":1108562631,
     "wof:placetype":"locality",

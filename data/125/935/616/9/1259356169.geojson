@@ -27,6 +27,12 @@
     "lbl:bbox":"41.90767,36.29171,41.94767,36.33171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908503336597: \"6b03e66b-1eb5-4974-9266-6f4bac92934b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7046949
+        "gn:id":7046949,
+        "ovtr:id":"6b03e66b-1eb5-4974-9266-6f4bac92934b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"858646e8f4a54571697dc6e2552b543b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259356169,
-    "wof:lastmodified":1566715227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakdah Khan",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

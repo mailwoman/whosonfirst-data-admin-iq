@@ -27,6 +27,12 @@
     "lbl:bbox":"43.27268,37.22622,43.31268,37.26622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551297517510: \"314e53bb-38c8-4b38-ae35-d94cd2582255\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90679
+        "gn:id":90679,
+        "ovtr:id":"314e53bb-38c8-4b38-ae35-d94cd2582255"
     },
     "wof:country":"IQ",
     "wof:geomhash":"22a3cec0b986fe7d9fb4168cf481f49a",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1344076863,
-    "wof:lastmodified":1566713997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sararu",
     "wof:parent_id":421182249,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.79667,35.74667,45.83667,35.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392118418736: \"dc9f4024-a06d-4316-8fde-56ae7d4c509d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94254
+        "gn:id":94254,
+        "ovtr:id":"dc9f4024-a06d-4316-8fde-56ae7d4c509d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7a5a01655518527a69276cb59154ec17",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226650821,
-    "wof:lastmodified":1566715417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kawkh",
     "wof:parent_id":1108562765,
     "wof:placetype":"locality",

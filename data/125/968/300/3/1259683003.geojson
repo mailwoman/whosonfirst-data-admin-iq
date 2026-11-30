@@ -27,6 +27,12 @@
     "lbl:bbox":"45.09811,34.85251,45.13811,34.89251",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117214424990: \"26e7fb50-65c0-4e16-bc21-dd7c58fdc67c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90188
+        "gn:id":90188,
+        "ovtr:id":"26e7fb50-65c0-4e16-bc21-dd7c58fdc67c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b0dbf2245ad547f48485d10486f1852b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1259683003,
-    "wof:lastmodified":1566715215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepe Sawz",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

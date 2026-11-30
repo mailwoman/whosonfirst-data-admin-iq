@@ -28,6 +28,12 @@
     "lbl:longitude":43.526269,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066807948372: \"7980ec19-5bb8-498f-82f7-f2d42eb85efe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95026
+        "gn:id":95026,
+        "ovtr:id":"7980ec19-5bb8-498f-82f7-f2d42eb85efe"
     },
     "wof:country":"IQ",
     "wof:geom_alt":[
@@ -89,7 +96,7 @@
         }
     ],
     "wof:id":1209686177,
-    "wof:lastmodified":1667247308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalakchi",
     "wof:parent_id":421172365,
     "wof:placetype":"locality",

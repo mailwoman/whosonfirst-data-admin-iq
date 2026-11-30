@@ -27,6 +27,12 @@
     "lbl:bbox":"45.02717,35.90658,45.06717,35.94658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844706990262: \"0acabbce-b9e3-4e48-b2f3-9f09b491499d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92707
+        "gn:id":92707,
+        "ovtr:id":"0acabbce-b9e3-4e48-b2f3-9f09b491499d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8f8637391fe44353b597ffe251bf5abc",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226668757,
-    "wof:lastmodified":1566715340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Falam Basha",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",

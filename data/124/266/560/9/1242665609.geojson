@@ -27,6 +27,12 @@
     "lbl:bbox":"43.75866,35.61744,43.79866,35.65744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283860622999: \"7614242d-53f6-45e9-9513-b8d3ead145d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390151
+        "gn:id":390151,
+        "ovtr:id":"7614242d-53f6-45e9-9513-b8d3ead145d6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"35a6bccf5484307cc7cd941b374e3881",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242665609,
-    "wof:lastmodified":1566715021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalash Khanah",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.27758,36.20546,43.31758,36.24546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469612938201: \"edce5171-163c-4014-b3df-495532bc8cb8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6860775
+        "gn:id":6860775,
+        "ovtr:id":"edce5171-163c-4014-b3df-495532bc8cb8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"405222c944395f3c1fa4105c3b15b98f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243246395,
-    "wof:lastmodified":1566715047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Tawajinah al Jadidah",
     "wof:parent_id":1108562631,
     "wof:placetype":"locality",

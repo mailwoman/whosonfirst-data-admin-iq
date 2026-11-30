@@ -27,6 +27,12 @@
     "lbl:bbox":"44.20266,36.38556,44.24266,36.42556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469417029407: \"e02a9e11-d886-44d4-82bc-6fb6f2d8dc18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446375
+        "gn:id":446375,
+        "ovtr:id":"e02a9e11-d886-44d4-82bc-6fb6f2d8dc18"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5c6c74cdaac340d1cbb57e559abaff8c",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1226223323,
-    "wof:lastmodified":1566715367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mawan",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

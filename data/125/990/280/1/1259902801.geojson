@@ -28,6 +28,12 @@
     "lbl:bbox":"44.75,35.59444,44.79,35.63444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473135237671: \"cf726ed1-ab24-4982-b4bd-bcd0e1c18d3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97227
+        "gn:id":97227,
+        "ovtr:id":"cf726ed1-ab24-4982-b4bd-bcd0e1c18d3b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f0482dda22d03f47ebc210ce4bc53ef9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259902801,
-    "wof:lastmodified":1566715173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danasafi",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.73625,36.35589,44.77625,36.39589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589864495100: \"e2a3ec0b-db48-446b-81a4-c94251bd12dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429328
+        "gn:id":8429328,
+        "ovtr:id":"e2a3ec0b-db48-446b-81a4-c94251bd12dc"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7ecaa38a9af3274690495857046fc40b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243386325,
-    "wof:lastmodified":1566714976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shemamike",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

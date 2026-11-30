@@ -27,6 +27,12 @@
     "lbl:bbox":"44.74667,33.64667,44.78667,33.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136838699773: \"60401851-5cdd-442d-b6c0-a8e668a13747\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91735
+        "gn:id":91735,
+        "ovtr:id":"60401851-5cdd-442d-b6c0-a8e668a13747"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2e41d7d58eab725880dedebfd9bf14d1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226331323,
-    "wof:lastmodified":1566715312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa'id at Tabaq",
     "wof:parent_id":1108562655,
     "wof:placetype":"locality",

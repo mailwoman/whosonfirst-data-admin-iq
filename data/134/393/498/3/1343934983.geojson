@@ -27,6 +27,12 @@
     "lbl:bbox":"44.09245,32.54969,44.13245,32.58969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895482736249: \"bae0de42-ee1c-4ccc-8161-2ed9611d46d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":387189
+        "gn:id":387189,
+        "ovtr:id":"bae0de42-ee1c-4ccc-8161-2ed9611d46d3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"466a2c52f0d8009743ccca9e07320c38",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343934983,
-    "wof:lastmodified":1566714059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat az Zayliyah",
     "wof:parent_id":1108562777,
     "wof:placetype":"locality",

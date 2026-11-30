@@ -27,6 +27,12 @@
     "lbl:bbox":"44.76337,36.31872,44.80337,36.35872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350131010224: \"c3a299bd-09cd-4359-ac9b-ea4d2182f057\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429336
+        "gn:id":8429336,
+        "ovtr:id":"c3a299bd-09cd-4359-ac9b-ea4d2182f057"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c102812caa7682957c3788d5e2114624",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243005007,
-    "wof:lastmodified":1566714978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surebne",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

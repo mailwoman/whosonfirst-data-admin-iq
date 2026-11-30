@@ -27,6 +27,12 @@
     "lbl:bbox":"44.42464,36.99909,44.46464,37.03909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255634239834: \"004eec36-070b-434a-96fb-8595431f1439\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94888
+        "gn:id":94888,
+        "ovtr:id":"004eec36-070b-434a-96fb-8595431f1439"
     },
     "wof:country":"IQ",
     "wof:geomhash":"db94ab0ad6502356e2583358ac667af4",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1309987347,
-    "wof:lastmodified":1566714904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Rash",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

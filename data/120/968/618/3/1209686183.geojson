@@ -27,6 +27,12 @@
     "lbl:bbox":"42.91598,36.15188,42.95598,36.19188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713036411190: \"24428c57-f6f4-464d-ba0a-a0bddba9dfef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89491
+        "gn:id":89491,
+        "ovtr:id":"24428c57-f6f4-464d-ba0a-a0bddba9dfef"
     },
     "wof:country":"IQ",
     "wof:geomhash":"899b3340cc148e09a7bb874adbc6533f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209686183,
-    "wof:lastmodified":1566714528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarkah",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

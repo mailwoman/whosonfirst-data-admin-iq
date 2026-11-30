@@ -27,6 +27,12 @@
     "lbl:bbox":"43.73183,36.60569,43.77183,36.64569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453659677248: \"4846f483-d2dc-4423-991c-f29bf2f971d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8679674
+        "gn:id":8679674,
+        "ovtr:id":"4846f483-d2dc-4423-991c-f29bf2f971d3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fb48f011e8a8a07bc999e25e8cd980a0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209588815,
-    "wof:lastmodified":1566714545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gir Ashur",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

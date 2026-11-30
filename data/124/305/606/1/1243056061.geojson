@@ -27,6 +27,12 @@
     "lbl:bbox":"43.62993,35.92318,43.66993,35.96318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684093873025: \"5a29eec3-ad5c-45c0-a2f4-a264bfdcf4b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93223
+        "gn:id":93223,
+        "ovtr:id":"5a29eec3-ad5c-45c0-a2f4-a264bfdcf4b1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a319a1e34815f4a19a89c0c5fb14b677",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243056061,
-    "wof:lastmodified":1566715091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mela Qire",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

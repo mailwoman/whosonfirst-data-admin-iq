@@ -27,6 +27,12 @@
     "lbl:bbox":"45.04712,35.02917,45.08712,35.06917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982118544419: \"40b3563c-c098-47fb-8a93-6672937861de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98121
+        "gn:id":98121,
+        "ovtr:id":"40b3563c-c098-47fb-8a93-6672937861de"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fec98bf63e3ba4ecf91d915dff0684a0",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310309887,
-    "wof:lastmodified":1566714767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakrah Gahrah",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

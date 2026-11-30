@@ -27,6 +27,12 @@
     "lbl:bbox":"45.54302,35.31936,45.58302,35.35936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295096108041: \"fdf00539-0971-4f3b-90aa-546b50ccc36f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92217
+        "gn:id":92217,
+        "ovtr:id":"fdf00539-0971-4f3b-90aa-546b50ccc36f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"63492e0c490814bdfbf5ea9d21014857",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209538411,
-    "wof:lastmodified":1566714462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qisirt al 'Ulya",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

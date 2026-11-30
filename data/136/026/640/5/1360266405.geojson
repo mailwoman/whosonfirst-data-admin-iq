@@ -27,6 +27,12 @@
     "lbl:bbox":"44.16466,36.11752,44.20466,36.15752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036792204318: \"c1c9b3b2-26a2-4d15-8c7d-da551b88fb70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92734
+        "gn:id":92734,
+        "ovtr:id":"c1c9b3b2-26a2-4d15-8c7d-da551b88fb70"
     },
     "wof:country":"IQ",
     "wof:geomhash":"08e68bc487c47b0d32215c5e4cf4a003",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360266405,
-    "wof:lastmodified":1566714896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bunjinah",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

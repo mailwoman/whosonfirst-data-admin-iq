@@ -27,6 +27,13 @@
     "lbl:bbox":"43.77077,37.00924,43.81077,37.04924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13680586: \"Shel\u0101diz\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13680586"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +64,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90872
+        "gn:id":13680586
     },
     "wof:country":"IQ",
     "wof:geomhash":"cf3bbc307c9c3b905be370a7a3166392",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1343943309,
-    "wof:lastmodified":1566714061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shiladiza",
     "wof:parent_id":421182249,
     "wof:placetype":"locality",

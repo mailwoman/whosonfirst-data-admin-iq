@@ -27,6 +27,12 @@
     "lbl:bbox":"44.18563,33.9661,44.22563,34.0061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439004912501: \"33f629b9-a7be-4d3b-9b58-dc78c34b6e0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98024
+        "gn:id":98024,
+        "ovtr:id":"33f629b9-a7be-4d3b-9b58-dc78c34b6e0b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"25ddb1503b6588d4bace675f966e850d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310564339,
-    "wof:lastmodified":1566714832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Bani Sa'd",
     "wof:parent_id":421180939,
     "wof:placetype":"locality",

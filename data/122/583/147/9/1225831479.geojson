@@ -27,6 +27,12 @@
     "lbl:bbox":"44.39784,34.99027,44.43784,35.03027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401762792867: \"282feca1-77d1-4759-8086-92037c831dee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":99467
+        "gn:id":99467,
+        "ovtr:id":"282feca1-77d1-4759-8086-92037c831dee"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5c2a53303ffbe4212dd078a517208663",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225831479,
-    "wof:lastmodified":1566715446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Albu Siraj",
     "wof:parent_id":1108562775,
     "wof:placetype":"locality",

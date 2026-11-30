@@ -27,6 +27,12 @@
     "lbl:bbox":"44.85679,35.24622,44.89679,35.28622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506194806672: \"876a5f74-5ecf-497a-825a-05a427d4daa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92329
+        "gn:id":92329,
+        "ovtr:id":"876a5f74-5ecf-497a-825a-05a427d4daa2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"016db1dabdabee8477d3744ca3c98dc5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327052911,
-    "wof:lastmodified":1566713849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qashqah",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

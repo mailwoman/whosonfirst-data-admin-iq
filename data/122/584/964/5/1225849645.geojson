@@ -27,6 +27,12 @@
     "lbl:bbox":"45.0293,35.36005,45.0693,35.40005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967519835674: \"eb611643-504d-4f1f-83bc-235d63cb50ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7330109
+        "gn:id":7330109,
+        "ovtr:id":"eb611643-504d-4f1f-83bc-235d63cb50ed"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5cddfa9d1976d95c95fe958f4783d1d4",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1225849645,
-    "wof:lastmodified":1566715439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Mamah",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

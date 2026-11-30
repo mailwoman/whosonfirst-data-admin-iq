@@ -27,6 +27,12 @@
     "lbl:bbox":"45.9292,35.3173,45.9692,35.3573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127368371804: \"131ce5c5-69bd-4ddf-acb5-8e99831a956d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93784
+        "gn:id":93784,
+        "ovtr:id":"131ce5c5-69bd-4ddf-acb5-8e99831a956d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7f318d20e03c15ce848c9ec5aaf8017c",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1242878835,
-    "wof:lastmodified":1566715005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Ways",
     "wof:parent_id":421183885,
     "wof:placetype":"locality",

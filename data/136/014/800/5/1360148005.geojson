@@ -27,6 +27,12 @@
     "lbl:bbox":"44.36262,33.78038,44.40262,33.82038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425235064545: \"fc3f2752-2acd-40b3-998b-c9dcb78d3e6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95333
+        "gn:id":95333,
+        "ovtr:id":"fc3f2752-2acd-40b3-998b-c9dcb78d3e6f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cc3484eb99cd829b7138899aa564bb82",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360148005,
-    "wof:lastmodified":1566714851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Musa Ja'far al Halabi",
     "wof:parent_id":1108562809,
     "wof:placetype":"locality",

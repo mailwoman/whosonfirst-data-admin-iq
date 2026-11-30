@@ -27,6 +27,12 @@
     "lbl:bbox":"43.08356,36.75969,43.12356,36.79969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277839151384: \"ddd4ec4e-537c-49e0-adb4-c54bb99b40d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445708
+        "gn:id":445708,
+        "ovtr:id":"ddd4ec4e-537c-49e0-adb4-c54bb99b40d1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ed7538e26126563d7d026c249ca56739",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276867365,
-    "wof:lastmodified":1566714311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Qulan",
     "wof:parent_id":1108562637,
     "wof:placetype":"locality",

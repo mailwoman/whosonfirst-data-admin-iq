@@ -27,6 +27,12 @@
     "lbl:bbox":"43.89062,36.48373,43.93062,36.52373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125842816371: \"a9d3ac64-1457-4945-86a7-ec22478f3a91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445623
+        "gn:id":445623,
+        "ovtr:id":"a9d3ac64-1457-4945-86a7-ec22478f3a91"
     },
     "wof:country":"IQ",
     "wof:geomhash":"4654b67508381181bf4068757df5e913",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243341759,
-    "wof:lastmodified":1566715083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wsumeryan",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

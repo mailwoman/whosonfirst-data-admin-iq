@@ -27,6 +27,12 @@
     "lbl:bbox":"43.79037,35.73952,43.83037,35.77952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532726977636: \"0aa916a5-f98c-4cc8-a3f3-cd3f80bb1950\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98837
+        "gn:id":98837,
+        "ovtr:id":"0aa916a5-f98c-4cc8-a3f3-cd3f80bb1950"
     },
     "wof:country":"IQ",
     "wof:geomhash":"4778e1e992b5723b9f7411b216c912af",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1310183241,
-    "wof:lastmodified":1566714787,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Awla Kawjilan",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

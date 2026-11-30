@@ -27,6 +27,12 @@
     "lbl:bbox":"44.09782,32.53942,44.13782,32.57942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735065468841: \"97befdac-9369-4253-ae61-276396171f8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":387190
+        "gn:id":387190,
+        "ovtr:id":"97befdac-9369-4253-ae61-276396171f8e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7fb5baba916ef8ec2ef12ea85f687397",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260161033,
-    "wof:lastmodified":1566714693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat as Sakhr al 'Arabi",
     "wof:parent_id":1108562777,
     "wof:placetype":"locality",

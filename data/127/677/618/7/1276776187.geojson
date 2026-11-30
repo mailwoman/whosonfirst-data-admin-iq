@@ -27,6 +27,13 @@
     "lbl:bbox":"47.95813,30.42636,47.99813,30.46636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13631407: \"Ab\u016b al-Kah\u1e63\u012bb\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13631407"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +58,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":100050
+        "gn:id":13631407
     },
     "wof:country":"IQ",
     "wof:geomhash":"fc2a803e71d801b776e6f67fabe40bf1",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276776187,
-    "wof:lastmodified":1566714413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abi al Khasib",
     "wof:parent_id":1108562735,
     "wof:placetype":"locality",

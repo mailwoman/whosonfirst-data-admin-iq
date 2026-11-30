@@ -27,6 +27,12 @@
     "lbl:bbox":"45.82935,35.4629,45.86935,35.5029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074172384331: \"e50b10b3-d5ff-41b1-9169-a7293e8f14e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":417313
+        "gn:id":417313,
+        "ovtr:id":"e50b10b3-d5ff-41b1-9169-a7293e8f14e0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f1e7edac35c0d93ede4792c93951e49e",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209337247,
-    "wof:lastmodified":1566714558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Juwalay M'aruf",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

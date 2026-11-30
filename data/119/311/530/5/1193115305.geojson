@@ -27,6 +27,12 @@
     "lbl:bbox":"44.31339,36.49238,44.35339,36.53238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231673376027: \"92f322cc-804c-4b46-b255-3cd8a444ab99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97855
+        "gn:id":97855,
+        "ovtr:id":"92f322cc-804c-4b46-b255-3cd8a444ab99"
     },
     "wof:country":"IQ",
     "wof:geomhash":"72afd9290f54ba2ef6c5f643e16819ff",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1193115305,
-    "wof:lastmodified":1566714648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bashur al `Ulya",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

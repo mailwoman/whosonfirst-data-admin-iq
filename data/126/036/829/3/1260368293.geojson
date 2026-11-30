@@ -27,6 +27,12 @@
     "lbl:bbox":"44.39169,36.27482,44.43169,36.31482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934778604996: \"7a12b567-138c-4f9d-8829-c6646aba6371\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446328
+        "gn:id":446328,
+        "ovtr:id":"7a12b567-138c-4f9d-8829-c6646aba6371"
     },
     "wof:country":"IQ",
     "wof:geomhash":"1b3e6ac864a8e21a33903e0321c21cc5",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1260368293,
-    "wof:lastmodified":1566714670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solawk",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

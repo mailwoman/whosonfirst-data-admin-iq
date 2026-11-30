@@ -27,6 +27,12 @@
     "lbl:bbox":"45.35467,34.72005,45.39467,34.76005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396184557180: \"f7eb0fb6-9f3f-426c-83bf-3001927b345b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89433
+        "gn:id":89433,
+        "ovtr:id":"f7eb0fb6-9f3f-426c-83bf-3001927b345b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dc53008a678158202b7c24611648f03d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242700679,
-    "wof:lastmodified":1566715092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalah Safar",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

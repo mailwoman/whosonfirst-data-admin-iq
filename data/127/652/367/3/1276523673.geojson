@@ -27,6 +27,12 @@
     "lbl:bbox":"44.21333,33.99667,44.25333,34.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021334968173: \"a7323b2c-21e6-45ed-96b9-8e521bf8641a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92641
+        "gn:id":92641,
+        "ovtr:id":"a7323b2c-21e6-45ed-96b9-8e521bf8641a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"1e5b1b9d869b422da926ee9f2ce3067d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276523673,
-    "wof:lastmodified":1566714416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal'at 'Ali al Mahmud al Qadimah",
     "wof:parent_id":1108562773,
     "wof:placetype":"locality",

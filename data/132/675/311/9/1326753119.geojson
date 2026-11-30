@@ -27,6 +27,12 @@
     "lbl:bbox":"45.3836,35.62729,45.4236,35.66729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880995858673: \"87a6e37c-93b4-456d-83e6-9bde94322d4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446002
+        "gn:id":446002,
+        "ovtr:id":"87a6e37c-93b4-456d-83e6-9bde94322d4e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dde83203c53f0a5901c6fd1c06b3841c",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326753119,
-    "wof:lastmodified":1566713785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Mikael",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

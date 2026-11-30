@@ -27,6 +27,12 @@
     "lbl:bbox":"43.50685,36.38436,43.54685,36.42436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364710578492: \"b90b6deb-d586-477a-aafa-24d8044764e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7018355
+        "gn:id":7018355,
+        "ovtr:id":"b90b6deb-d586-477a-aafa-24d8044764e5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"19112c108f28edfc99b7ba0496009baf",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276625041,
-    "wof:lastmodified":1566714430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tirbasi",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

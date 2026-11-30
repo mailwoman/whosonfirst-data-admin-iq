@@ -27,6 +27,12 @@
     "lbl:bbox":"45.12267,34.37919,45.16267,34.41919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457473313571: \"78d28299-2680-46c0-97d5-ecc81fcdb016\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90993
+        "gn:id":90993,
+        "ovtr:id":"78d28299-2680-46c0-97d5-ecc81fcdb016"
     },
     "wof:country":"IQ",
     "wof:geomhash":"29663de3d6d372ce6379f91cc783980d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209809225,
-    "wof:lastmodified":1566714573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaykh Bawa",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

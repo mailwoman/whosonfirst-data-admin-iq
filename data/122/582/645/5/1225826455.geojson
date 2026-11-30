@@ -27,6 +27,12 @@
     "lbl:bbox":"44.00684,35.83077,44.04684,35.87077",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463398522929: \"06604459-2de5-4885-b729-037774908e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6768312
+        "gn:id":6768312,
+        "ovtr:id":"06604459-2de5-4885-b729-037774908e1b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ccdbde63174610f9b5127df792f3f65a",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1225826455,
-    "wof:lastmodified":1566715434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ali Awa",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

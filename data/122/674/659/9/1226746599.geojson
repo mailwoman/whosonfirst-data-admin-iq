@@ -27,6 +27,12 @@
     "lbl:bbox":"45.19891,34.91888,45.23891,34.95888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269240376054: \"ade06d95-2ab6-4fa9-bbc3-55ed90df301c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96676
+        "gn:id":96676,
+        "ovtr:id":"ade06d95-2ab6-4fa9-bbc3-55ed90df301c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"540955c6173bb303d9145bf2f73f9f1f",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1226746599,
-    "wof:lastmodified":1566715300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumah Khul",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

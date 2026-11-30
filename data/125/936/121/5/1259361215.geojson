@@ -27,6 +27,12 @@
     "lbl:bbox":"44.74787,35.87177,44.78787,35.91177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371358053937: \"f8b1d7d7-581e-4888-aee6-f8bd4a1aaf3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96436
+        "gn:id":96436,
+        "ovtr:id":"f8b1d7d7-581e-4888-aee6-f8bd4a1aaf3c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c9fcf6711fca60262ee91974b1e7e297",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259361215,
-    "wof:lastmodified":1566715151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumat Shini",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

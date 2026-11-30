@@ -27,6 +27,12 @@
     "lbl:bbox":"43.49053,35.66524,43.53053,35.70524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666304254239: \"c4e28353-0fe6-4917-a677-ce4689a31e61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89637
+        "gn:id":89637,
+        "ovtr:id":"c4e28353-0fe6-4917-a677-ce4689a31e61"
     },
     "wof:country":"IQ",
     "wof:geomhash":"bfd55dad5c894d8a82ee750a1becb900",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1277165501,
-    "wof:lastmodified":1566714449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Girde Pan",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

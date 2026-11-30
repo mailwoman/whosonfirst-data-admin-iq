@@ -27,6 +27,12 @@
     "lbl:bbox":"44.97056,34.76583,45.01056,34.80583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239201116287: \"1e627246-4171-4317-9643-11e9576f336e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89961
+        "gn:id":89961,
+        "ovtr:id":"1e627246-4171-4317-9643-11e9576f336e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"05eda44db5fa97fa488d7b86a704d0b3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293090109,
-    "wof:lastmodified":1566714142,
+    "wof:lastmodified":1796066469,
     "wof:name":"'Umar Bal",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

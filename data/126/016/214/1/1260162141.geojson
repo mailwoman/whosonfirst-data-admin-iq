@@ -27,6 +27,12 @@
     "lbl:bbox":"44.43507,36.50538,44.47507,36.54538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941800172995: \"6d1638f4-ceb1-4959-a8e2-a92ff293e15f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446751
+        "gn:id":446751,
+        "ovtr:id":"6d1638f4-ceb1-4959-a8e2-a92ff293e15f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"57260be6e4332ae444ac6fb4dbf99608",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260162141,
-    "wof:lastmodified":1566714695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gawrah Kuk",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

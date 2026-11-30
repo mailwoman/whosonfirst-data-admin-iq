@@ -27,6 +27,12 @@
     "lbl:bbox":"45.6352,35.05322,45.6752,35.09322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116025796996: \"046c896e-68d3-4b0b-bda5-2a094b16b00a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98041
+        "gn:id":98041,
+        "ovtr:id":"046c896e-68d3-4b0b-bda5-2a094b16b00a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"765bc3ffc6b8a49d1022a4c074c5207f",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326652791,
-    "wof:lastmodified":1566713906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bani Khaylan",
     "wof:parent_id":1108562767,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.33,35.96333,44.37,36.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818666905275: \"fb7d2971-e588-4340-8921-f6cf0bc9b957\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97942
+        "gn:id":97942,
+        "ovtr:id":"fb7d2971-e588-4340-8921-f6cf0bc9b957"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3eeee7772f44f79c54cac3550b8c7020",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260378997,
-    "wof:lastmodified":1566714679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bardbur",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

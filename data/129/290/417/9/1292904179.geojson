@@ -27,6 +27,12 @@
     "lbl:bbox":"44.53046,31.95021,44.57046,31.99021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402408186262: \"a969d9f1-dced-488f-a548-5e8f04d6f4ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6850077
+        "gn:id":6850077,
+        "ovtr:id":"a969d9f1-dced-488f-a548-5e8f04d6f4ff"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ca3469d951d3bb839ea807288086d4e1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292904179,
-    "wof:lastmodified":1566714244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ridam Marzuk",
     "wof:parent_id":1108562699,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.71654,36.36839,44.75654,36.40839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617603775815: \"ceb0da23-4752-4783-9cef-65a009912410\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96414
+        "gn:id":96414,
+        "ovtr:id":"ceb0da23-4752-4783-9cef-65a009912410"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f0314d1e1d7b6d6686679f43de00e1bc",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209313579,
-    "wof:lastmodified":1566714454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuwayj Kalan",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

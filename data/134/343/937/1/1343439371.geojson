@@ -27,6 +27,12 @@
     "lbl:bbox":"44.0035,36.07743,44.0435,36.11743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998939169373: \"77c1f8f4-05cb-4c88-9574-76acaec7020b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446183
+        "gn:id":446183,
+        "ovtr:id":"77c1f8f4-05cb-4c88-9574-76acaec7020b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"51f64ecd99d03970a88870a2d16a3656",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343439371,
-    "wof:lastmodified":1566714116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirdah Rash As`ad",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.3484,36.79829,44.3884,36.83829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313218926143: \"100554f4-e200-4d7d-8eee-248121153ad1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":391068
+        "gn:id":391068,
+        "ovtr:id":"100554f4-e200-4d7d-8eee-248121153ad1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ea65a49b6ee14c2d4a7b345c2f707e88",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1327017905,
-    "wof:lastmodified":1566713766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xerden",
     "wof:parent_id":1108562747,
     "wof:placetype":"locality",

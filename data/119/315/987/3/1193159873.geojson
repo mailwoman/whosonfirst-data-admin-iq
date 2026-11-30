@@ -27,6 +27,12 @@
     "lbl:bbox":"45.28707,35.62239,45.32707,35.66239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846956036169: \"3f9adf9e-f8ed-4ae6-92d1-eeca2c8c6f3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90490
+        "gn:id":90490,
+        "ovtr:id":"3f9adf9e-f8ed-4ae6-92d1-eeca2c8c6f3b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"128091bb51abbbdb4e77f16c4841caf9",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1193159873,
-    "wof:lastmodified":1566714624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surkat al 'Ulya",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.53275,36.33264,43.57275,36.37264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627233561474: \"511a05a7-ce70-4e16-ac20-ccb413bcf5ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7018358
+        "gn:id":7018358,
+        "ovtr:id":"511a05a7-ce70-4e16-ac20-ccb413bcf5ac"
     },
     "wof:country":"IQ",
     "wof:geomhash":"70d97fd12ae34de3b535504841c3738b",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293262701,
-    "wof:lastmodified":1566714287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turkmaz",
     "wof:parent_id":1108562631,
     "wof:placetype":"locality",

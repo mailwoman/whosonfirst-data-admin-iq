@@ -26,6 +26,12 @@
     "lbl:bbox":"44.89945,35.90667,44.93945,35.94667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584804781671: \"407d249a-0156-4f5e-b70c-58e952d37a31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95011
+        "gn:id":95011,
+        "ovtr:id":"407d249a-0156-4f5e-b70c-58e952d37a31"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6d0261e46283d408e4bb85a5245cc435",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243351453,
-    "wof:lastmodified":1566715076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalkah Sumaq",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",

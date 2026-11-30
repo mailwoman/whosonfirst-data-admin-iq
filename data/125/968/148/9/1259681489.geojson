@@ -27,6 +27,12 @@
     "lbl:bbox":"44.68491,32.54066,44.72491,32.58066",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262899134922: \"dbdfc145-fb58-4571-b4f0-4f833040ecec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6754626
+        "gn:id":6754626,
+        "ovtr:id":"dbdfc145-fb58-4571-b4f0-4f833040ecec"
     },
     "wof:country":"IQ",
     "wof:geomhash":"13e383790e60b94a9901638c77d60558",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259681489,
-    "wof:lastmodified":1566715218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat al Ikha'",
     "wof:parent_id":421188909,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.78739,35.58496,45.82739,35.62496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685397336977: \"c0f46174-74c5-4362-a7dd-95c9aa313b89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445950
+        "gn:id":445950,
+        "ovtr:id":"c0f46174-74c5-4362-a7dd-95c9aa313b89"
     },
     "wof:country":"IQ",
     "wof:geomhash":"396cc54da7cd9f784f58417f359ac822",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1210015633,
-    "wof:lastmodified":1566714606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dashti Kharman",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

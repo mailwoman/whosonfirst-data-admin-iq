@@ -27,6 +27,12 @@
     "lbl:bbox":"44.34859,35.3016,44.38859,35.3416",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307466295769: \"bf7f7e9a-db3f-44ed-b6f4-f66bdd85e155\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89542
+        "gn:id":89542,
+        "ovtr:id":"bf7f7e9a-db3f-44ed-b6f4-f66bdd85e155"
     },
     "wof:country":"IQ",
     "wof:geomhash":"bd48e00da15f1aeec793be9ce61a3709",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1309992315,
-    "wof:lastmodified":1566714914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zindanah",
     "wof:parent_id":1108562775,
     "wof:placetype":"locality",

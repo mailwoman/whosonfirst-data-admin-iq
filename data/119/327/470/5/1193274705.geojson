@@ -27,6 +27,12 @@
     "lbl:bbox":"44.99126,36.35703,45.03126,36.39703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513763462946: \"75a93c8d-210d-488f-8c5d-2272bb467956\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97618
+        "gn:id":97618,
+        "ovtr:id":"75a93c8d-210d-488f-8c5d-2272bb467956"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dfaf7ee7ea4eff601fe7591dae5da924",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1193274705,
-    "wof:lastmodified":1566714645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biye Resh",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

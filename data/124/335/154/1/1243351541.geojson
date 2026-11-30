@@ -27,6 +27,12 @@
     "lbl:bbox":"43.87266,35.80171,43.91266,35.84171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193639211003: \"10778aba-fba0-4017-b60b-81d9cec4ee41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97632
+        "gn:id":97632,
+        "ovtr:id":"10778aba-fba0-4017-b60b-81d9cec4ee41"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3445f9fb5c71b1ff62dc6321f89655b8",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1243351541,
-    "wof:lastmodified":1566715077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bir Diyan",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

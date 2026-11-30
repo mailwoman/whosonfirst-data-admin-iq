@@ -27,6 +27,12 @@
     "lbl:bbox":"44.03829,32.61584,44.07829,32.65584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147917940363: \"4b949785-99db-41cd-8567-9221118a13e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":387211
+        "gn:id":387211,
+        "ovtr:id":"4b949785-99db-41cd-8567-9221118a13e2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"81acbca7c6aa411b59c6f61ec6b7448b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276858425,
-    "wof:lastmodified":1667247822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat al Faltawiyah",
     "wof:parent_id":421194967,
     "wof:placetype":"locality",

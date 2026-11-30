@@ -27,6 +27,12 @@
     "lbl:bbox":"43.62059,36.39903,43.66059,36.43903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504212283827: \"68e2a3a7-3e16-4ff9-9381-98992fa30e5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7018352
+        "gn:id":7018352,
+        "ovtr:id":"68e2a3a7-3e16-4ff9-9381-98992fa30e5d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"4096a88233f37f8e406ec1f8ce84f89e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1309888599,
-    "wof:lastmodified":1566714955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirdah Ban",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

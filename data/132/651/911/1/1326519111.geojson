@@ -27,6 +27,12 @@
     "lbl:bbox":"44.94781,34.72462,44.98781,34.76462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549936133930: \"bc34cd74-b1a9-46c9-a2b6-fd0ed3df8775\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -141,7 +147,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6879519
+        "gn:id":6879519,
+        "ovtr:id":"bc34cd74-b1a9-46c9-a2b6-fd0ed3df8775"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2771ca10e964514b19dcba4eefbd4e61",
@@ -155,7 +162,7 @@
         }
     ],
     "wof:id":1326519111,
-    "wof:lastmodified":1636494824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuban",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

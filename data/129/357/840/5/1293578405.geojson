@@ -27,6 +27,12 @@
     "lbl:bbox":"45.68172,34.92408,45.72172,34.96408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743569340628: \"794af562-1dd9-42c6-bcd9-4672021f8d87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93428
+        "gn:id":93428,
+        "ovtr:id":"794af562-1dd9-42c6-bcd9-4672021f8d87"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d10af90f0b2ee3599e35b7c7a37c49e1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293578405,
-    "wof:lastmodified":1566714219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mishiyaw",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

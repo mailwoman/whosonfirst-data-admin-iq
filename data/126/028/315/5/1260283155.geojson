@@ -27,6 +27,12 @@
     "lbl:bbox":"44.8635,35.02172,44.9035,35.06172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093659550915: \"e207a807-4459-4c65-9ecf-8978f0391d97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331507
+        "gn:id":7331507,
+        "ovtr:id":"e207a807-4459-4c65-9ecf-8978f0391d97"
     },
     "wof:country":"IQ",
     "wof:geomhash":"221449ef337f0234a256bf4d452faf35",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260283155,
-    "wof:lastmodified":1566714702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Qadir Shaykh Muhammad",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

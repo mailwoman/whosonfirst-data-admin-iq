@@ -27,6 +27,12 @@
     "lbl:bbox":"44.59022,35.94689,44.63022,35.98689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775215280417: \"04767cd6-6c3f-4844-a564-c64dc7868429\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7350201
+        "gn:id":7350201,
+        "ovtr:id":"04767cd6-6c3f-4844-a564-c64dc7868429"
     },
     "wof:country":"IQ",
     "wof:geomhash":"28bbaea3287e6a061fb1fc986866cbcc",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226827189,
-    "wof:lastmodified":1566715373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kunah Gurik",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

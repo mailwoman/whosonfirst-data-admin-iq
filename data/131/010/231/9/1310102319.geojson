@@ -27,6 +27,12 @@
     "lbl:bbox":"44.22239,33.43922,44.26239,33.47922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592704563371: \"ffc8dc1e-bf9f-4814-95e6-70c12184cc29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9993788
+        "gn:id":9993788,
+        "ovtr:id":"ffc8dc1e-bf9f-4814-95e6-70c12184cc29"
     },
     "wof:country":"IQ",
     "wof:geomhash":"93ce9bfbfb4fad9ae59ff68e3e98e501",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310102319,
-    "wof:lastmodified":1667247976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hayy ash Shuhada'",
     "wof:parent_id":1108562795,
     "wof:placetype":"locality",

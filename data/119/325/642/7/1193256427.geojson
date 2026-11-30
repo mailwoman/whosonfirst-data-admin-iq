@@ -27,6 +27,12 @@
     "lbl:bbox":"43.58169,36.06429,43.62169,36.10429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758083979647: \"2df8de29-1d65-4d41-a1e2-0fdd12ceddfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":99955
+        "gn:id":99955,
+        "ovtr:id":"2df8de29-1d65-4d41-a1e2-0fdd12ceddfa"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b04efc272a7a8455e59ac31dc8cd58ec",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193256427,
-    "wof:lastmodified":1566714632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Jardah",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

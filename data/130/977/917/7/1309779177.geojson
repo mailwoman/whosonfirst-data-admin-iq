@@ -27,6 +27,12 @@
     "lbl:bbox":"42.92949,36.17266,42.96949,36.21266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646051069822: \"5692ccac-bfb3-4f42-b683-13adfa288c2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95555
+        "gn:id":95555,
+        "ovtr:id":"5692ccac-bfb3-4f42-b683-13adfa288c2f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"80cf4314861c21b2f7bc321ba00f3397",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309779177,
-    "wof:lastmodified":1566714917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umm Sijan",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

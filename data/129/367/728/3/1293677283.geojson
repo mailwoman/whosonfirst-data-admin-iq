@@ -27,6 +27,12 @@
     "lbl:bbox":"44.15698,36.51471,44.19698,36.55471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615984078983: \"afab6293-c4de-49f1-9e66-494568b55943\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446542
+        "gn:id":446542,
+        "ovtr:id":"afab6293-c4de-49f1-9e66-494568b55943"
     },
     "wof:country":"IQ",
     "wof:geomhash":"eacb71fb08a01816d8c867374a6eee8e",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1293677283,
-    "wof:lastmodified":1566714233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giraw",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

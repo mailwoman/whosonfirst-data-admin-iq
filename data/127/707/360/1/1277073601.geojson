@@ -27,6 +27,12 @@
     "lbl:bbox":"45.30327,35.56429,45.34327,35.60429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358343077972: \"ea339df3-a7c2-482d-9539-ba54736cb5d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":417106
+        "gn:id":417106,
+        "ovtr:id":"ea339df3-a7c2-482d-9539-ba54736cb5d0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"982825a9231d4e2dc15e8e51fb8e77af",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1277073601,
-    "wof:lastmodified":1667247840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bawah Mirdah al 'Ulya",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

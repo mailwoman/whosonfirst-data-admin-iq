@@ -27,6 +27,12 @@
     "lbl:bbox":"45.13785,35.31638,45.17785,35.35638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827980293310: \"237fa1ea-0d96-4907-9321-feaf3353fdd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383774
+        "gn:id":383774,
+        "ovtr:id":"237fa1ea-0d96-4907-9321-feaf3353fdd9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ab5bc3a8d2a4283a4034a26fed65e773",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276979075,
-    "wof:lastmodified":1566714421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalahrashi Muhammad Sulayman",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

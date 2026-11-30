@@ -27,6 +27,12 @@
     "lbl:bbox":"44.01162,36.01792,44.05162,36.05792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463547310989: \"67deb395-1601-4865-b6bb-f5058e8aee12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446175
+        "gn:id":446175,
+        "ovtr:id":"67deb395-1601-4865-b6bb-f5058e8aee12"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fd12313459a21d08b3dfe24fe6ed25c1",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310193345,
-    "wof:lastmodified":1566714807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Murtke",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

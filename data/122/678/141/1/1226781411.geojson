@@ -27,6 +27,12 @@
     "lbl:bbox":"45.31064,35.55683,45.35064,35.59683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297351786782: \"a6b993c7-f202-496c-aaea-f68f53e9a6b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98233
+        "gn:id":98233,
+        "ovtr:id":"a6b993c7-f202-496c-aaea-f68f53e9a6b5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"23bc06afe0dff55696d85c8b127ac367",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226781411,
-    "wof:lastmodified":1667247636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bawah Mirdah",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

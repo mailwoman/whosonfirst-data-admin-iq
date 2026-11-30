@@ -27,6 +27,12 @@
     "lbl:bbox":"42.88718,37.10373,42.92718,37.14373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769713855935: \"d913b395-41af-4c6e-b17a-bd289a796f4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446090
+        "gn:id":446090,
+        "ovtr:id":"d913b395-41af-4c6e-b17a-bd289a796f4b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2fe131247817da289e2292baa9e7310d",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343652375,
-    "wof:lastmodified":1566713942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagulakah",
     "wof:parent_id":890445289,
     "wof:placetype":"locality",

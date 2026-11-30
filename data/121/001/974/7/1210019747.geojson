@@ -28,6 +28,12 @@
     "lbl:bbox":"47.40639,31.00472,47.44639,31.04472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671695554982: \"e969277b-53b3-44f6-a044-e292c5d3d331\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92856
+        "gn:id":92856,
+        "ovtr:id":"e969277b-53b3-44f6-a044-e292c5d3d331"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a16995e97e369361893c7eeb66729c89",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1210019747,
-    "wof:lastmodified":1566714607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuhayrat",
     "wof:parent_id":1108562719,
     "wof:placetype":"locality",

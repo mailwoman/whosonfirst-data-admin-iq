@@ -27,6 +27,12 @@
     "lbl:bbox":"44.84377,35.46932,44.88377,35.50932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828999944669: \"3112049f-8b2f-476a-b6a5-8afb35bb18a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92131
+        "gn:id":92131,
+        "ovtr:id":"3112049f-8b2f-476a-b6a5-8afb35bb18a5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"08d49dbf2ac7020cab2e34a9e76f821c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209814487,
-    "wof:lastmodified":1566714597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qushkut",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

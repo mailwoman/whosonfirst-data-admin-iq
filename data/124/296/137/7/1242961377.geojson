@@ -27,6 +27,12 @@
     "lbl:bbox":"44.74517,36.81067,44.78517,36.85067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903968168166: \"e2b28e6b-e477-4325-b7be-d7b5f6ed103f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8558625
+        "gn:id":8558625,
+        "ovtr:id":"e2b28e6b-e477-4325-b7be-d7b5f6ed103f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"36606ff863aedf8a0425ad88cb9779e7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242961377,
-    "wof:lastmodified":1566715112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binperez",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:longitude":44.491816,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298366336694: \"8bbe2750-ca23-42dc-9b3f-db3e25db7a63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -54,6 +60,7 @@
     "wof:concordances":{
         "gn:id":99060,
         "gp:id":1979522,
+        "ovtr:id":"8bbe2750-ca23-42dc-9b3f-db3e25db7a63",
         "qs_pg:id":512159
     },
     "wof:country":"IQ",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":890417893,
-    "wof:lastmodified":1667247436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Mishkh\u0101b",
     "wof:parent_id":1108562693,
     "wof:placetype":"locality",

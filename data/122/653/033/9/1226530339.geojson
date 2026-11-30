@@ -27,6 +27,12 @@
     "lbl:bbox":"44.63881,35.98409,44.67881,36.02409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521842689804: \"b81d082f-8815-485a-9d8b-d83ed8c6cb3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446191
+        "gn:id":446191,
+        "ovtr:id":"b81d082f-8815-485a-9d8b-d83ed8c6cb3e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0e972694074cea84ed6a7741e2a9bf23",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226530339,
-    "wof:lastmodified":1566715422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dare Mezin",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

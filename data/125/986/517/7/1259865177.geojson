@@ -27,6 +27,12 @@
     "lbl:bbox":"42.86904,36.82867,42.90904,36.86867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937424125770: \"87a51247-5fa2-4b6a-a73e-91e3ee532308\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90322
+        "gn:id":90322,
+        "ovtr:id":"87a51247-5fa2-4b6a-a73e-91e3ee532308"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f549d5815e043e4286989c91f5d71961",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1259865177,
-    "wof:lastmodified":1566715262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tankah Dulib",
     "wof:parent_id":1108562637,
     "wof:placetype":"locality",

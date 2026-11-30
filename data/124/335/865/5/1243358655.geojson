@@ -27,6 +27,12 @@
     "lbl:bbox":"45.08266,34.47748,45.12266,34.51748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380477953198: \"47e46246-fc57-434e-a400-50067a586ecf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94249
+        "gn:id":94249,
+        "ovtr:id":"47e46246-fc57-434e-a400-50067a586ecf"
     },
     "wof:country":"IQ",
     "wof:geomhash":"eb1264f1098c3ca2c94e83b5930fb33e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243358655,
-    "wof:lastmodified":1566715078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kawkaz",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.9275,36.3992,43.9675,36.4392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479270390146: \"ab9fde35-79f5-4922-aa27-dc7ff445d8b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445489
+        "gn:id":445489,
+        "ovtr:id":"ab9fde35-79f5-4922-aa27-dc7ff445d8b8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cb9924b3af5bef7db8194a6b9535a6a1",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276852021,
-    "wof:lastmodified":1566714394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirdi Mawt",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

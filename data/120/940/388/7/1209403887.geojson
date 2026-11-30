@@ -27,6 +27,12 @@
     "lbl:bbox":"45.12502,34.45722,45.16502,34.49722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484862873553: \"d2013612-6a1f-4b84-bb9d-46d74670da46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6928297
+        "gn:id":6928297,
+        "ovtr:id":"d2013612-6a1f-4b84-bb9d-46d74670da46"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e4f1d1495b1e3113b1ce23ad234870a3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209403887,
-    "wof:lastmodified":1566714513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Sandiq",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

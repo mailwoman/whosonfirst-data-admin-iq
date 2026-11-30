@@ -27,6 +27,12 @@
     "lbl:bbox":"44.43337,34.7676,44.47337,34.8076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398081750536: \"a9a30f86-c466-4a93-a8fb-0fe4de8d2ccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97628
+        "gn:id":97628,
+        "ovtr:id":"a9a30f86-c466-4a93-a8fb-0fe4de8d2ccd"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9a8e924e7b78869d6fba783c6926d25f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277037993,
-    "wof:lastmodified":1566714381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Bir Ahmad Mahmud",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

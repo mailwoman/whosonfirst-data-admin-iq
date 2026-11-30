@@ -27,6 +27,12 @@
     "lbl:bbox":"43.07574,37.0161,43.11574,37.0561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709087639403: \"20cef20e-ba5e-45fb-97ca-9ae44fb4b336\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":93706,
+        "ovtr:id":"20cef20e-ba5e-45fb-97ca-9ae44fb4b336",
         "wk:page":"Mangesh%2C_Iraq"
     },
     "wof:country":"IQ",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1260065901,
-    "wof:lastmodified":1566714682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangesh",
     "wof:parent_id":421204025,
     "wof:placetype":"locality",

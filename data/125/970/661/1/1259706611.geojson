@@ -26,6 +26,12 @@
     "lbl:bbox":"44.74212,35.05376,44.78212,35.09376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454314964108: \"198a191c-fcfd-4228-8291-203b20f5d525\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97463
+        "gn:id":97463,
+        "ovtr:id":"198a191c-fcfd-4228-8291-203b20f5d525"
     },
     "wof:country":"IQ",
     "wof:geomhash":"88466eb2e1c78c961b7f3ad95e52ff9f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259706611,
-    "wof:lastmodified":1566715187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalah Duwanah",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

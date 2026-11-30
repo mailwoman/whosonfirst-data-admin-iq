@@ -27,6 +27,12 @@
     "lbl:bbox":"44.36706,36.93303,44.40706,36.97303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601042022067: \"70b2a147-cb61-4e84-9ba4-dd0a0bf28b3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664091
+        "gn:id":8664091,
+        "ovtr:id":"70b2a147-cb61-4e84-9ba4-dd0a0bf28b3c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"31fe3ebe6d4938f20607ad910200ee93",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293670201,
-    "wof:lastmodified":1566714232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kewne Gund",
     "wof:parent_id":1108562747,
     "wof:placetype":"locality",

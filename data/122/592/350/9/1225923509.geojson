@@ -27,6 +27,12 @@
     "lbl:bbox":"43.60528,35.36188,43.64528,35.40188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793006816306: \"6cfeb92e-2aec-4bd1-836d-7a19306c4162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91056
+        "gn:id":91056,
+        "ovtr:id":"6cfeb92e-2aec-4bd1-836d-7a19306c4162"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b35199a84b1cace468fbf76669b59be5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225923509,
-    "wof:lastmodified":1566715273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat ash Shari'ah",
     "wof:parent_id":1108562743,
     "wof:placetype":"locality",

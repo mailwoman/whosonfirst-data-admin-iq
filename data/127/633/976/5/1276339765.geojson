@@ -27,6 +27,12 @@
     "lbl:bbox":"44.54162,36.33934,44.58162,36.37934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8168100916748: \"7711c44b-6a30-41b5-9079-7d04523a959d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446244
+        "gn:id":446244,
+        "ovtr:id":"7711c44b-6a30-41b5-9079-7d04523a959d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"582d419b630f9f8f6035a79b5684f83d",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276339765,
-    "wof:lastmodified":1566714352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chewey Xwaru",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

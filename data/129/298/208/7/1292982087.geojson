@@ -27,6 +27,12 @@
     "lbl:bbox":"44.47246,36.10503,44.51246,36.14503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834821745378: \"1e4f4899-85a9-4741-bc4c-6157d2d4c14f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429344
+        "gn:id":8429344,
+        "ovtr:id":"1e4f4899-85a9-4741-bc4c-6157d2d4c14f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fc90f219857e8d079c463892c34fa914",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1292982087,
-    "wof:lastmodified":1566714239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haci Kakol",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

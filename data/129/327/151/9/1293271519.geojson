@@ -27,6 +27,12 @@
     "lbl:bbox":"43.7599,35.41214,43.7999,35.45214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032366917275: \"3486149a-ec0c-45b1-a140-7bd98c954030\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91907
+        "gn:id":91907,
+        "ovtr:id":"3486149a-ec0c-45b1-a140-7bd98c954030"
     },
     "wof:country":"IQ",
     "wof:geomhash":"25d13900942da21a14e66039ddf518a2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293271519,
-    "wof:lastmodified":1566714259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat ar Rummanah",
     "wof:parent_id":1108562743,
     "wof:placetype":"locality",

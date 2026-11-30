@@ -27,6 +27,12 @@
     "lbl:bbox":"45.0977,35.54822,45.1377,35.58822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843264247328: \"d84733dd-3799-43dd-907b-8e438865640a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94641
+        "gn:id":94641,
+        "ovtr:id":"d84733dd-3799-43dd-907b-8e438865640a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"beef8568cb4fba4fc5cb1902f5a68655",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1259506435,
-    "wof:lastmodified":1566715207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaldan",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

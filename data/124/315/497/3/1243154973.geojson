@@ -27,6 +27,12 @@
     "lbl:bbox":"43.75098,36.53283,43.79098,36.57283",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774398388955: \"ac8cba37-749f-43c2-bd28-531891d29503\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445644
+        "gn:id":445644,
+        "ovtr:id":"ac8cba37-749f-43c2-bd28-531891d29503"
     },
     "wof:country":"IQ",
     "wof:geomhash":"675bea5c748a4c197e101b296a04da49",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1243154973,
-    "wof:lastmodified":1566715051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarukani Palasan",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

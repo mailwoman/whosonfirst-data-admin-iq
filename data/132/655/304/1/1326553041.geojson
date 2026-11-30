@@ -27,6 +27,12 @@
     "lbl:bbox":"44.69368,35.85183,44.73368,35.89183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065027443962: \"58e13a65-0c74-4d88-adec-3cf9990b8186\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96503
+        "gn:id":96503,
+        "ovtr:id":"58e13a65-0c74-4d88-adec-3cf9990b8186"
     },
     "wof:country":"IQ",
     "wof:geomhash":"90f705fa60c49f02b81ab8122a9525c8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326553041,
-    "wof:lastmodified":1566713884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kird Khabr",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

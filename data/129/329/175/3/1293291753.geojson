@@ -27,6 +27,12 @@
     "lbl:bbox":"45.23367,35.44733,45.27367,35.48733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160558634965: \"1a813e76-9679-446b-b730-54a97f8a99cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97157
+        "gn:id":97157,
+        "ovtr:id":"1a813e76-9679-446b-b730-54a97f8a99cb"
     },
     "wof:country":"IQ",
     "wof:geomhash":"824b766f574445eafa4ff42d08daa86f",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293291753,
-    "wof:lastmodified":1566714263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dari Kahli",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

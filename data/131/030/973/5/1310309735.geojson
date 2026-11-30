@@ -27,6 +27,12 @@
     "lbl:bbox":"45.79363,35.01821,45.83363,35.05821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341485251205: \"9d929283-6ee8-42ce-86cf-b6a2c9563c08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":417225
+        "gn:id":417225,
+        "ovtr:id":"9d929283-6ee8-42ce-86cf-b6a2c9563c08"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8f65ba0e5f98b6ace5291fc62a25433a",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310309735,
-    "wof:lastmodified":1566714767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bani Bulan",
     "wof:parent_id":421183885,
     "wof:placetype":"locality",

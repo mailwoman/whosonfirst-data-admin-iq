@@ -27,6 +27,12 @@
     "lbl:bbox":"45.17544,35.45246,45.21544,35.49246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997722695018: \"51c21066-aa36-4359-8503-b67f036855af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97179
+        "gn:id":97179,
+        "ovtr:id":"51c21066-aa36-4359-8503-b67f036855af"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ac596aaa5cf44341c2dabb090db354ec",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310500725,
-    "wof:lastmodified":1566714820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darband Sutaw",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

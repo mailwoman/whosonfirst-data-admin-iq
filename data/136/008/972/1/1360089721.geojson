@@ -27,6 +27,12 @@
     "lbl:bbox":"45.88579,35.22,45.92579,35.26",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150435824453: \"09efa75d-bde8-4b0a-97dd-b71bac6fe3c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":417261
+        "gn:id":417261,
+        "ovtr:id":"09efa75d-bde8-4b0a-97dd-b71bac6fe3c6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f1d9d3549798998992810a04caac665c",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1360089721,
-    "wof:lastmodified":1566714868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Shaykh",
     "wof:parent_id":421183885,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.75941,35.47467,45.79941,35.51467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511050737677: \"80974508-447e-4837-a611-edb715ee1c44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":417319
+        "gn:id":417319,
+        "ovtr:id":"80974508-447e-4837-a611-edb715ee1c44"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5b7808d87847f85ed09bb3d7ad223ba0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209520381,
-    "wof:lastmodified":1566714487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Mam",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

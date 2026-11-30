@@ -27,6 +27,12 @@
     "lbl:bbox":"43.80103,36.60356,43.84103,36.64356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778119329879: \"31c49a17-a40f-4a2d-b9ae-0ccae2bb6839\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8664706
+        "gn:id":8664706,
+        "ovtr:id":"31c49a17-a40f-4a2d-b9ae-0ccae2bb6839"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b67a5c73eb6e8f2aef4a3f78a9c8be75",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276843403,
-    "wof:lastmodified":1566714410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hishke Best",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

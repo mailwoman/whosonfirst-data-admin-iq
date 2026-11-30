@@ -27,6 +27,12 @@
     "lbl:bbox":"43.92864,35.95354,43.96864,35.99354",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300320355842: \"d6f1b295-f0a6-4b9c-a302-530dd988404f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96910
+        "gn:id":96910,
+        "ovtr:id":"d6f1b295-f0a6-4b9c-a302-530dd988404f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"23a03f9c23cda808cf0b170002d25b34",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1225925115,
-    "wof:lastmodified":1566715273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Du Girdkan",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

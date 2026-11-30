@@ -27,6 +27,12 @@
     "lbl:bbox":"45.07675,35.07499,45.11675,35.11499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189630798680: \"54b6a4d0-b28e-4c75-b876-9f7fccfbbe9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93220
+        "gn:id":93220,
+        "ovtr:id":"54b6a4d0-b28e-4c75-b876-9f7fccfbbe9f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c6440adf9591db7ab602a93bdb25bfce",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1210021081,
-    "wof:lastmodified":1566714612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mulla 'Umar",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.94171,36.33738,43.98171,36.37738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444815529225: \"1b114f8d-d930-489a-a202-77dcaeb76be6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95167
+        "gn:id":95167,
+        "ovtr:id":"1b114f8d-d930-489a-a202-77dcaeb76be6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d4c17d08a563b7a124a534a7b85a9a62",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1260162121,
-    "wof:lastmodified":1566714695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chachnikan Afandi",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

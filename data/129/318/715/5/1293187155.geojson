@@ -27,6 +27,12 @@
     "lbl:bbox":"44.49884,35.64831,44.53884,35.68831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529259728835: \"32c963a1-c796-462e-a212-d1526b050fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95083
+        "gn:id":95083,
+        "ovtr:id":"32c963a1-c796-462e-a212-d1526b050fec"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3c4b16fbbe37f8459851a0995dab9695",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293187155,
-    "wof:lastmodified":1566714256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Julhan",
     "wof:parent_id":421199293,
     "wof:placetype":"locality",

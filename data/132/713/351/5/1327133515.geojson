@@ -27,6 +27,12 @@
     "lbl:bbox":"45.08762,35.45049,45.12762,35.49049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543984191385: \"3e8983ae-980c-468b-a62f-260a5f5c79eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90592
+        "gn:id":90592,
+        "ovtr:id":"3e8983ae-980c-468b-a62f-260a5f5c79eb"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5e279b992f5954bc6c96d66315404af4",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1327133515,
-    "wof:lastmodified":1566713830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sufi Hasan",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

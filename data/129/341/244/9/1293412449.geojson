@@ -27,6 +27,12 @@
     "lbl:bbox":"44.79378,36.25606,44.83378,36.29606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563876442054: \"a86dfde3-c598-48c9-b3a9-f636681681d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93462
+        "gn:id":93462,
+        "ovtr:id":"a86dfde3-c598-48c9-b3a9-f636681681d5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"62dcf1f16a57a5baf6ff34d981cacc34",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293412449,
-    "wof:lastmodified":1566714172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirah Bak",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

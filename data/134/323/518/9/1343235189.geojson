@@ -27,6 +27,12 @@
     "lbl:bbox":"43.38781,36.12081,43.42781,36.16081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066670298249: \"63b50812-3a5d-4061-8cef-b584d474f945\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94400
+        "gn:id":94400,
+        "ovtr:id":"63b50812-3a5d-4061-8cef-b584d474f945"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a8500eecde825456148ae3bba41756e5",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343235189,
-    "wof:lastmodified":1566714011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Khidr Alyas",
     "wof:parent_id":1108562631,
     "wof:placetype":"locality",

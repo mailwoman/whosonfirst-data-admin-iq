@@ -27,6 +27,12 @@
     "lbl:bbox":"43.31921,36.1731,43.35921,36.2131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782077349254: \"444e70b5-505d-4d44-b8ae-b0c57353b1e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89968
+        "gn:id":89968,
+        "ovtr:id":"444e70b5-505d-4d44-b8ae-b0c57353b1e9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"96fe41123703e84b7826366caf727e67",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326800761,
-    "wof:lastmodified":1566713792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat 'Umarkan",
     "wof:parent_id":1108562631,
     "wof:placetype":"locality",

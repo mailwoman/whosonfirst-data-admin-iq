@@ -27,6 +27,12 @@
     "lbl:bbox":"45.44612,35.05867,45.48612,35.09867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586725179399: \"70652763-3592-43a8-a89d-deaa5115f5e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7330198
+        "gn:id":7330198,
+        "ovtr:id":"70652763-3592-43a8-a89d-deaa5115f5e1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"14e536f02c897e8a732ff6e6281567d4",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209128651,
-    "wof:lastmodified":1566714508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darah Wanah",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

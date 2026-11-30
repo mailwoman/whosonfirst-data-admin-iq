@@ -27,6 +27,12 @@
     "lbl:bbox":"43.97242,36.2525,44.01242,36.2925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274423045510: \"c7c87f2b-df4d-40ab-81c6-c53f4c784d25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96473
+        "gn:id":96473,
+        "ovtr:id":"c7c87f2b-df4d-40ab-81c6-c53f4c784d25"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2ddc21cc3f34e18e41491af3869b81f8",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310186183,
-    "wof:lastmodified":1566714786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gird Cutyar",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

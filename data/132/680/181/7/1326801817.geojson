@@ -27,6 +27,12 @@
     "lbl:bbox":"44.28685,35.01793,44.32685,35.05793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769272783224: \"621d0186-c7a0-4ba3-aef6-3486d0cd857c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6820692
+        "gn:id":6820692,
+        "ovtr:id":"621d0186-c7a0-4ba3-aef6-3486d0cd857c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8a01b51a23d2216a5c5f0f9044165535",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326801817,
-    "wof:lastmodified":1566713793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dalas as Sughra",
     "wof:parent_id":1108562775,
     "wof:placetype":"locality",

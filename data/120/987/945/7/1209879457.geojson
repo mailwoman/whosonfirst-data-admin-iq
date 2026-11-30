@@ -27,6 +27,12 @@
     "lbl:bbox":"44.90632,34.83769,44.94632,34.87769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434645799412: \"4bcf11c2-4c7d-48c0-bb26-fccf32496847\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6879548
+        "gn:id":6879548,
+        "ovtr:id":"4bcf11c2-4c7d-48c0-bb26-fccf32496847"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a9f1368df40c37d71721e70ec406f207",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209879457,
-    "wof:lastmodified":1566714571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darwaznat Juwamir",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.69758,35.39586,43.73758,35.43586",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134498427870: \"e159f07b-5a58-4f77-83ec-161b0d15ddf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90722
+        "gn:id":90722,
+        "ovtr:id":"e159f07b-5a58-4f77-83ec-161b0d15ddf2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"83e17a306bbc400a434316d6166f5808",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327120559,
-    "wof:lastmodified":1566713839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Sadr an Nahr",
     "wof:parent_id":1108562743,
     "wof:placetype":"locality",

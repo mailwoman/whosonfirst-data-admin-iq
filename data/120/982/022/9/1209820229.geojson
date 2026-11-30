@@ -27,6 +27,12 @@
     "lbl:bbox":"45.24449,36.2646,45.28449,36.3046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423252410828: \"d2b6bd44-519f-44ff-be91-ea6640e5b048\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429848
+        "gn:id":8429848,
+        "ovtr:id":"d2b6bd44-519f-44ff-be91-ea6640e5b048"
     },
     "wof:country":"IQ",
     "wof:geomhash":"4a1db0696944236d9c6b5af66c1db0e5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209820229,
-    "wof:lastmodified":1566714522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarkanda",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

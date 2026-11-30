@@ -27,6 +27,12 @@
     "lbl:bbox":"43.45227,35.5008,43.49227,35.5408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610698528005: \"cc3b77fb-6808-4c53-bf02-1f61e2f0fddd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6804444
+        "gn:id":6804444,
+        "ovtr:id":"cc3b77fb-6808-4c53-bf02-1f61e2f0fddd"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5f411d8061b0bdcb4422461ea22f7d1b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309690537,
-    "wof:lastmodified":1566714940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat al Hadiqah",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

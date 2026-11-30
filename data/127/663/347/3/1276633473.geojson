@@ -27,6 +27,12 @@
     "lbl:bbox":"43.61363,35.59528,43.65363,35.63528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611198889044: \"df08dae2-d958-4816-b255-12b4969082c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92232
+        "gn:id":92232,
+        "ovtr:id":"df08dae2-d958-4816-b255-12b4969082c3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e66bf093276fbfb014307ed1658af5e7",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1276633473,
-    "wof:lastmodified":1566714426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qujah Sbilkah",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

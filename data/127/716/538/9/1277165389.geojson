@@ -27,6 +27,12 @@
     "lbl:bbox":"44.75892,35.89502,44.79892,35.93502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035019977234: \"1b5412ae-8e22-4856-a789-8de60be8c8de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94554
+        "gn:id":94554,
+        "ovtr:id":"1b5412ae-8e22-4856-a789-8de60be8c8de"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d16674cf75170158c729b85cefa6aaa7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277165389,
-    "wof:lastmodified":1566714450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharab",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

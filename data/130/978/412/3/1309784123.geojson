@@ -27,6 +27,12 @@
     "lbl:bbox":"44.54094,36.54205,44.58094,36.58205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119953662285: \"fdf6a533-e6d4-4520-a3a7-db36baae2df9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":99640
+        "gn:id":99640,
+        "ovtr:id":"fdf6a533-e6d4-4520-a3a7-db36baae2df9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"642bf63fcaa5ffa4ece5c98ed78793ad",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1309784123,
-    "wof:lastmodified":1566714925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akoyan",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

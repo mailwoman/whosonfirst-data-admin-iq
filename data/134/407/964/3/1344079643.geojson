@@ -27,6 +27,12 @@
     "lbl:bbox":"45.34138,35.85563,45.38138,35.89563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457259129612: \"927ec329-a736-4955-aeac-a299a09d9744\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92469
+        "gn:id":92469,
+        "ovtr:id":"927ec329-a736-4955-aeac-a299a09d9744"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f611eeeb7627a5388999e2bd31140be8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344079643,
-    "wof:lastmodified":1566713997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qamisi",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

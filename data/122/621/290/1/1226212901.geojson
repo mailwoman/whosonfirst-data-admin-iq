@@ -27,6 +27,12 @@
     "lbl:bbox":"43.10166,36.16966,43.14166,36.20966",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211925209863: \"5b64ec95-8451-4659-b5b1-97c443cac8dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":99056
+        "gn:id":99056,
+        "ovtr:id":"5b64ec95-8451-4659-b5b1-97c443cac8dc"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0b1403d257e2f0b746292bf090551d19",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226212901,
-    "wof:lastmodified":1566715292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat al Mu`abaydi",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

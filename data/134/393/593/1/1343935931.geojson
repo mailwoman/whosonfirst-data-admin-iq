@@ -27,6 +27,12 @@
     "lbl:bbox":"44.72018,36.77134,44.76018,36.81134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442915539315: \"33153875-e88f-46f5-be1d-4afde84328f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8558629
+        "gn:id":8558629,
+        "ovtr:id":"33153875-e88f-46f5-be1d-4afde84328f4"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9445aabc616dbf50180904cd02d568c8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343935931,
-    "wof:lastmodified":1566714058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani She'ban",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

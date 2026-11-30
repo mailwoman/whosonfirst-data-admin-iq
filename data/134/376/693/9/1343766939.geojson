@@ -27,6 +27,12 @@
     "lbl:bbox":"45.10498,36.02528,45.14498,36.06528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366437406998: \"7d55ce3e-6880-443f-8225-1284dacabb44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92935
+        "gn:id":92935,
+        "ovtr:id":"7d55ce3e-6880-443f-8225-1284dacabb44"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d71984cb96bc010e99c0861d114f57c8",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343766939,
-    "wof:lastmodified":1566714016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nawl Jawkah",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.12578,36.33555,44.16578,36.37555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161606036456: \"6526638d-5aa7-4358-8b38-979f84984407\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7097643
+        "gn:id":7097643,
+        "ovtr:id":"6526638d-5aa7-4358-8b38-979f84984407"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3d745ed9cf33430d64042a03686e57a5",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243150253,
-    "wof:lastmodified":1566715051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shinawah",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.52311,35.40187,45.56311,35.44187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945177660767: \"bd9bdca5-b478-4579-b2eb-3533d91e6102\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94397
+        "gn:id":94397,
+        "ovtr:id":"bd9bdca5-b478-4579-b2eb-3533d91e6102"
     },
     "wof:country":"IQ",
     "wof:geomhash":"47f65bc14129a1f6351ffdad790a6297",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1326962197,
-    "wof:lastmodified":1566713900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalah",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

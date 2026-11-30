@@ -27,6 +27,12 @@
     "lbl:bbox":"44.36586,36.46751,44.40586,36.50751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098384578537: \"f81cb065-e080-47de-a5f7-97e8ffba2fa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7097678
+        "gn:id":7097678,
+        "ovtr:id":"f81cb065-e080-47de-a5f7-97e8ffba2fa2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"00885a188075fccdd60fbcdc584a5104",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243251539,
-    "wof:lastmodified":1566715063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fatawah",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

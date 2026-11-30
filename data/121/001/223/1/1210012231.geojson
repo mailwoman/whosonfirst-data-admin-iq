@@ -27,6 +27,12 @@
     "lbl:bbox":"43.39174,36.91852,43.43174,36.95852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667501712165: \"f9ad9596-573a-4878-983e-b3e9e910a660\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97433
+        "gn:id":97433,
+        "ovtr:id":"f9ad9596-573a-4878-983e-b3e9e910a660"
     },
     "wof:country":"IQ",
     "wof:geomhash":"06f5091e5e3d0de2fee27a872a5e32db",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1210012231,
-    "wof:lastmodified":1566714606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chamanki as Sufla",
     "wof:parent_id":421182249,
     "wof:placetype":"locality",

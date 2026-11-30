@@ -27,6 +27,12 @@
     "lbl:bbox":"45.19878,34.40119,45.23878,34.44119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311542417919: \"31f558e3-5321-409e-8f3d-d43fc9b8dfc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93360
+        "gn:id":93360,
+        "ovtr:id":"31f558e3-5321-409e-8f3d-d43fc9b8dfc7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"71e8daf0a8c86bf917e9d176a94588c5",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243443359,
-    "wof:lastmodified":1566715144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shayrak",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

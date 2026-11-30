@@ -27,6 +27,12 @@
     "lbl:bbox":"45.14917,34.34278,45.18917,34.38278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359667660664: \"1628c627-bab1-4ea0-9d6a-9619e43f7fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93949
+        "gn:id":93949,
+        "ovtr:id":"1628c627-bab1-4ea0-9d6a-9619e43f7fec"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a39556dbad9e80c4570da0f8b01f552e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225840345,
-    "wof:lastmodified":1566715442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mudun Jarbah",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

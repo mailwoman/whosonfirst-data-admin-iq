@@ -27,6 +27,12 @@
     "lbl:bbox":"45.26567,36.18764,45.30567,36.22764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874760405951: \"c591940f-2387-4eb3-93d3-ddb4922f9262\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8431417
+        "gn:id":8431417,
+        "ovtr:id":"c591940f-2387-4eb3-93d3-ddb4922f9262"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8f4ed04f0ddeb0fa5f92d0d0b87344a7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326935215,
-    "wof:lastmodified":1566713809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hewreban",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

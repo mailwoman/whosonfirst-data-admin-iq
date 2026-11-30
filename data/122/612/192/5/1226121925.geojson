@@ -27,6 +27,12 @@
     "lbl:bbox":"43.80378,35.44731,43.84378,35.48731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595078240816: \"41724795-7ed0-4326-ae90-a681124879c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6770509
+        "gn:id":6770509,
+        "ovtr:id":"41724795-7ed0-4326-ae90-a681124879c3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d2663670e598666704e7667538f2b2e1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226121925,
-    "wof:lastmodified":1566715385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat al `Arishah al `Ulya",
     "wof:parent_id":1108562743,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.51122,36.06833,44.55122,36.10833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313152253855: \"3d921648-89c8-43d0-b32b-6d47540a57cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429345
+        "gn:id":8429345,
+        "ovtr:id":"3d921648-89c8-43d0-b32b-6d47540a57cc"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5b98df4b28cd1200fcd99efb8f43c81c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259661885,
-    "wof:lastmodified":1566715224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shiwi Samal",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.79842,35.45957,45.83842,35.49957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415221108673: \"8771e0d4-7974-435c-934a-da3b60342415\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95769
+        "gn:id":95769,
+        "ovtr:id":"8771e0d4-7974-435c-934a-da3b60342415"
     },
     "wof:country":"IQ",
     "wof:geomhash":"54a909af17e33c7fd70f86b1b3c999f8",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1260187369,
-    "wof:lastmodified":1566714691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hawzi Huwaja",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

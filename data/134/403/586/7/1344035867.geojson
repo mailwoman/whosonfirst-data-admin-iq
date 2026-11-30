@@ -27,6 +27,12 @@
     "lbl:bbox":"44.28125,36.51005,44.32125,36.55005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041061022811: \"49dff219-c739-46d5-a895-d1a1169b308a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7539060
+        "gn:id":7539060,
+        "ovtr:id":"49dff219-c739-46d5-a895-d1a1169b308a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ef0c9eb190a49e73f6809beb20cf73a2",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1344035867,
-    "wof:lastmodified":1566714082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasmiye",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

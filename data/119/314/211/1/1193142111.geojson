@@ -27,6 +27,12 @@
     "lbl:bbox":"45.37189,34.99602,45.41189,35.03602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326121776256: \"9a52b661-d314-4963-b812-03f4dd7a859c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95518
+        "gn:id":95518,
+        "ovtr:id":"9a52b661-d314-4963-b812-03f4dd7a859c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ac7534249be3e894ac61419c5f9417c0",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193142111,
-    "wof:lastmodified":1566714631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imam Muhammad",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

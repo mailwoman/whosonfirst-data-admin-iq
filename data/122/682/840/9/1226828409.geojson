@@ -27,6 +27,12 @@
     "lbl:bbox":"44.08086,35.52459,44.12086,35.56459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070032518087: \"bea60bb4-d8fc-462b-8d2c-aacae34165d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94289
+        "gn:id":94289,
+        "ovtr:id":"bea60bb4-d8fc-462b-8d2c-aacae34165d9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"59a0b8d7e80fc9ef5e21ba223661c523",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226828409,
-    "wof:lastmodified":1566715372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kunah Riwi",
     "wof:parent_id":1108562807,
     "wof:placetype":"locality",

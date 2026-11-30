@@ -27,6 +27,12 @@
     "lbl:bbox":"45.31784,35.44302,45.35784,35.48302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100234868372: \"850f80cc-2e5d-4642-9e9c-71362e33a08a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92509
+        "gn:id":92509,
+        "ovtr:id":"850f80cc-2e5d-4642-9e9c-71362e33a08a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3f10182118893a89ce1d88c841bad499",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1326729587,
-    "wof:lastmodified":1566713781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal'at Sur",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

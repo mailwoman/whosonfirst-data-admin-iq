@@ -27,6 +27,12 @@
     "lbl:bbox":"46.36333,31.46333,46.40333,31.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840643195731: \"aeb1078d-b345-4e57-8d6d-a2f0da9a660b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95291
+        "gn:id":95291,
+        "ovtr:id":"aeb1078d-b345-4e57-8d6d-a2f0da9a660b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8045d3987a0b705f80d1df369180c02b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259773213,
-    "wof:lastmodified":1566715185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jama'at al Ma'yuf",
     "wof:parent_id":1108562741,
     "wof:placetype":"locality",

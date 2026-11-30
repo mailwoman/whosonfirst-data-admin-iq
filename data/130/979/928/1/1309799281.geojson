@@ -27,6 +27,12 @@
     "lbl:bbox":"43.27154,37.15858,43.31154,37.19858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932980807527: \"856d5dc7-8044-4448-89fe-88d8d593a11c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390824
+        "gn:id":390824,
+        "ovtr:id":"856d5dc7-8044-4448-89fe-88d8d593a11c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"481605c80954ee02020925c732bf95e3",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1309799281,
-    "wof:lastmodified":1566714924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tushambik",
     "wof:parent_id":421182249,
     "wof:placetype":"locality",

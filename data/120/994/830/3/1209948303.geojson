@@ -28,6 +28,12 @@
     "lbl:longitude":45.873965,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867357144749: \"cc939e8e-8ef9-4960-9e78-014d0c61f0fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -70,7 +76,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91283
+        "gn:id":91283,
+        "ovtr:id":"cc939e8e-8ef9-4960-9e78-014d0c61f0fd"
     },
     "wof:country":"IQ",
     "wof:geom_alt":[
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1209948303,
-    "wof:lastmodified":1667247309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyid Sadiq",
     "wof:parent_id":421183885,
     "wof:placetype":"locality",

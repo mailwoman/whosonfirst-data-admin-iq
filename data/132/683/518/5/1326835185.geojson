@@ -27,6 +27,12 @@
     "lbl:bbox":"45.15508,35.38131,45.19508,35.42131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834543587729: \"27699264-3806-4de2-8568-4b365c89517d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96381
+        "gn:id":96381,
+        "ovtr:id":"27699264-3806-4de2-8568-4b365c89517d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"aabce8d4aff747a8722a32e96088c21b",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1326835185,
-    "wof:lastmodified":1566713882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumah Zarid",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

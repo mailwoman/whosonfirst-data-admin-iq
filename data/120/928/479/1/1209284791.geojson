@@ -27,6 +27,12 @@
     "lbl:bbox":"43.54801,36.74718,43.58801,36.78718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901449953299: \"3c78d01d-0de4-439f-a992-1345371b9eeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445737
+        "gn:id":445737,
+        "ovtr:id":"3c78d01d-0de4-439f-a992-1345371b9eeb"
     },
     "wof:country":"IQ",
     "wof:geomhash":"76d282822c68685ec718fe30998f0f5c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209284791,
-    "wof:lastmodified":1566714586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qubb",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

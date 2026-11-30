@@ -27,6 +27,12 @@
     "lbl:bbox":"44.29187,35.33632,44.33187,35.37632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485638671080: \"35b689a4-2266-42ba-b1d4-22abebd9d2ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97382
+        "gn:id":97382,
+        "ovtr:id":"35b689a4-2266-42ba-b1d4-22abebd9d2ca"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d4f5ed4a528878381ebff92b87642c8b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344143245,
-    "wof:lastmodified":1566713980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chardaghli",
     "wof:parent_id":421199293,
     "wof:placetype":"locality",

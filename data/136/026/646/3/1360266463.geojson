@@ -27,6 +27,12 @@
     "lbl:bbox":"43.83468,35.95289,43.87468,35.99289",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085886529566: \"b34f5e55-09a1-4bc8-964f-c928d3d68895\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95106
+        "gn:id":95106,
+        "ovtr:id":"b34f5e55-09a1-4bc8-964f-c928d3d68895"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a3cd790ef3352223804cfbff23d02d9d",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1360266463,
-    "wof:lastmodified":1566714896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taze",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.16325,36.3405,45.20325,36.3805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602319996616: \"18ed17ff-98cb-4b84-b960-c2e0c81d69ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8015981
+        "gn:id":8015981,
+        "ovtr:id":"18ed17ff-98cb-4b84-b960-c2e0c81d69ad"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9333b6048028a3c3d831758e866f9493",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1293783049,
-    "wof:lastmodified":1566714200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Erke",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

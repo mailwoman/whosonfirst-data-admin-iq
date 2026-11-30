@@ -27,6 +27,12 @@
     "lbl:bbox":"45.71986,35.40694,45.75986,35.44694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164507360498: \"00657795-6b78-487d-acd0-feed142e0334\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455010
+        "gn:id":7455010,
+        "ovtr:id":"00657795-6b78-487d-acd0-feed142e0334"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6a2adba0ac6a7926db7c88c0e87e6e05",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1344179939,
-    "wof:lastmodified":1566714072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirah Barah",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

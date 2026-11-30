@@ -27,6 +27,12 @@
     "lbl:bbox":"44.09676,35.93531,44.13676,35.97531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048632160538: \"1294b4fe-7bd1-43ef-850c-263578a3bf62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95806
+        "gn:id":95806,
+        "ovtr:id":"1294b4fe-7bd1-43ef-850c-263578a3bf62"
     },
     "wof:country":"IQ",
     "wof:geomhash":"aa4d7690b8fe39f222d9ece3b0860e44",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1293377905,
-    "wof:lastmodified":1566714148,
+    "wof:lastmodified":1796066469,
     "wof:name":"An Najagh",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

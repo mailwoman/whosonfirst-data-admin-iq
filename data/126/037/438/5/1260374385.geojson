@@ -27,6 +27,12 @@
     "lbl:bbox":"44.67862,33.97634,44.71862,34.01634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570637421037: \"40175860-190a-40a1-adda-2256fcb6660b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98780
+        "gn:id":98780,
+        "ovtr:id":"40175860-190a-40a1-adda-2256fcb6660b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ccb9f803d1f12dadada81f635c8612cb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260374385,
-    "wof:lastmodified":1566714678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazim al Isma'il",
     "wof:parent_id":421169765,
     "wof:placetype":"locality",

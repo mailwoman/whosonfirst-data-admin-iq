@@ -27,6 +27,12 @@
     "lbl:bbox":"44.27778,35.37972,44.31778,35.41972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840771676327: \"a1567eff-7f51-40dc-90c1-6841040aff11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90355
+        "gn:id":90355,
+        "ovtr:id":"a1567eff-7f51-40dc-90c1-6841040aff11"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cacf148cc05f2848248d1fdde7f20656",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343447227,
-    "wof:lastmodified":1566714113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tall Jalaw",
     "wof:parent_id":421199293,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.7432,36.851,44.7832,36.891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101370142080: \"fc327070-a4e4-45d7-849e-9ad7c0012e52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97607
+        "gn:id":97607,
+        "ovtr:id":"fc327070-a4e4-45d7-849e-9ad7c0012e52"
     },
     "wof:country":"IQ",
     "wof:geomhash":"06d13629970d3421e0edc7c173116b3f",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1344238051,
-    "wof:lastmodified":1566713992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Birkan",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

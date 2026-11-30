@@ -27,6 +27,12 @@
     "lbl:bbox":"45.11441,34.39799,45.15441,34.43799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107056763045: \"213e87dc-5606-49b5-a479-942c21e93ffd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94982
+        "gn:id":94982,
+        "ovtr:id":"213e87dc-5606-49b5-a479-942c21e93ffd"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0f471ec7e92b17170a38c7b1936b239e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309695909,
-    "wof:lastmodified":1566714941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kand Sur",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

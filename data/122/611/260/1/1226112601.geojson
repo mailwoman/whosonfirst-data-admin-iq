@@ -27,6 +27,12 @@
     "lbl:bbox":"43.94039,36.59531,43.98039,36.63531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629933560094: \"6108041a-7690-4b59-8978-679d554de4ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6983007
+        "gn:id":6983007,
+        "ovtr:id":"6108041a-7690-4b59-8978-679d554de4ba"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d282b09c71ac12b8c740141a79a0a869",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226112601,
-    "wof:lastmodified":1566715310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fisrawg",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

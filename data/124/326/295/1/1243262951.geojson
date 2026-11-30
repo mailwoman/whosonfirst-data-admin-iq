@@ -27,6 +27,12 @@
     "lbl:bbox":"45.27044,34.56444,45.31044,34.60444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277652681432: \"f46b9226-8ba3-4018-a1dd-339ceaa8a60f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96373
+        "gn:id":96373,
+        "ovtr:id":"f46b9226-8ba3-4018-a1dd-339ceaa8a60f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e776dd85c848dcd5014728f5a057bfa2",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1243262951,
-    "wof:lastmodified":1566715141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirdah Mawzinah",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

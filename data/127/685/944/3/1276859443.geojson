@@ -27,6 +27,12 @@
     "lbl:bbox":"44.30649,36.25529,44.34649,36.29529",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8168306343671: \"4fc66c28-d39a-4912-a23d-53c0e1ea2690\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446308
+        "gn:id":446308,
+        "ovtr:id":"4fc66c28-d39a-4912-a23d-53c0e1ea2690"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3edfccc5a28534de846dc31427e463fb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276859443,
-    "wof:lastmodified":1566714396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darband Kawmasban",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

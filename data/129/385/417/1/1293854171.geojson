@@ -27,6 +27,12 @@
     "lbl:bbox":"41.85317,36.2197,41.89317,36.2597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913999942530: \"048f5852-4ebd-4d46-9350-91e1f8f64423\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92709
+        "gn:id":92709,
+        "ovtr:id":"048f5852-4ebd-4d46-9350-91e1f8f64423"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9f5a67e6add632528f4df4639afa46e3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293854171,
-    "wof:lastmodified":1566714186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qabusiyah",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

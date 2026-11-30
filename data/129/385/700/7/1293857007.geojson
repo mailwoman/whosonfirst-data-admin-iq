@@ -27,6 +27,12 @@
     "lbl:bbox":"43.25015,35.9146,43.29015,35.9546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859437919205: \"86644f07-ffc8-4365-8187-9730c4e65e8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90789
+        "gn:id":90789,
+        "ovtr:id":"86644f07-ffc8-4365-8187-9730c4e65e8f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6138646e766cab62f421c140e35961ac",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293857007,
-    "wof:lastmodified":1566714185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat as Sadah ash Shuwayrat",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

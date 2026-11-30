@@ -27,6 +27,12 @@
     "lbl:bbox":"44.0727,35.6698,44.1127,35.7098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328249444719: \"9b23025a-59ba-4ae5-83cb-2b006a581898\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6768318
+        "gn:id":6768318,
+        "ovtr:id":"9b23025a-59ba-4ae5-83cb-2b006a581898"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f241e8e2df5ea8989a4e437853762d5d",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1344133351,
-    "wof:lastmodified":1566713977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khazraj",
     "wof:parent_id":1108562807,
     "wof:placetype":"locality",

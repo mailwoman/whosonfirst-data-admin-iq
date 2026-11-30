@@ -27,6 +27,12 @@
     "lbl:bbox":"44.42684,32.81303,44.46684,32.85303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596863184039: \"74b1afe0-16f1-4b20-b9c0-29cbbc6b2646\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":387321
+        "gn:id":387321,
+        "ovtr:id":"74b1afe0-16f1-4b20-b9c0-29cbbc6b2646"
     },
     "wof:country":"IQ",
     "wof:geomhash":"20eac298e0b4cdca13b5c8ffa8117c62",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193159145,
-    "wof:lastmodified":1566714623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Muwaylihah al Ula",
     "wof:parent_id":421188909,
     "wof:placetype":"locality",

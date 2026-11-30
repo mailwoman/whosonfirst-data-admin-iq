@@ -27,6 +27,12 @@
     "lbl:bbox":"45.26306,35.02068,45.30306,35.06068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831326025040: \"114cd790-2ac1-4308-9314-5e26de6dcc3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94124
+        "gn:id":94124,
+        "ovtr:id":"114cd790-2ac1-4308-9314-5e26de6dcc3f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8a028c7fcbfd384e7b85ce449f749f4c",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1343284763,
-    "wof:lastmodified":1566714101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurdamir Haji Husayn",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

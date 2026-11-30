@@ -27,6 +27,12 @@
     "lbl:bbox":"45.14072,34.18233,45.18072,34.22233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361434222432: \"f79b8e4f-ea82-4632-a78b-565d7747def7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6928186
+        "gn:id":6928186,
+        "ovtr:id":"f79b8e4f-ea82-4632-a78b-565d7747def7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"113bd284202af32fbe8a0259f17c05cd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293707217,
-    "wof:lastmodified":1566714181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ash Sharha",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

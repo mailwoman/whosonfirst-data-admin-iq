@@ -27,6 +27,12 @@
     "lbl:bbox":"44.35125,32.61315,44.39125,32.65315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948242069086: \"e3213fc6-d990-4b21-9607-dbe6b64617eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6818072
+        "gn:id":6818072,
+        "ovtr:id":"e3213fc6-d990-4b21-9607-dbe6b64617eb"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2dbc1d0a9f4ced8862e999763bae2bbf",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293096481,
-    "wof:lastmodified":1566714142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Umm Mazlum",
     "wof:parent_id":421172849,
     "wof:placetype":"locality",

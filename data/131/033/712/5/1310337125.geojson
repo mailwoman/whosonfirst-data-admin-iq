@@ -27,6 +27,12 @@
     "lbl:bbox":"45.60792,35.08916,45.64792,35.12916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567068617832: \"087e46d6-b136-4b5b-9e5e-abffb6d78a16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7454990
+        "gn:id":7454990,
+        "ovtr:id":"087e46d6-b136-4b5b-9e5e-abffb6d78a16"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ee90a29379c850357f0e140dc7de5bda",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1310337125,
-    "wof:lastmodified":1566714829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulan",
     "wof:parent_id":1108562767,
     "wof:placetype":"locality",

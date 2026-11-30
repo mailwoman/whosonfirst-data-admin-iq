@@ -27,6 +27,12 @@
     "lbl:bbox":"44.80409,36.2669,44.84409,36.3069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060152166276: \"d4e65d2a-4b2c-4cfb-8518-64f2566c01a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91229
+        "gn:id":91229,
+        "ovtr:id":"d4e65d2a-4b2c-4cfb-8518-64f2566c01a1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"90795b6f89d6a7fed9617648a882a1a7",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1243576811,
-    "wof:lastmodified":1566715065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serkebkan",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

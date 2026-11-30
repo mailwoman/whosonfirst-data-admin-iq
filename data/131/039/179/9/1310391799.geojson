@@ -27,6 +27,12 @@
     "lbl:bbox":"44.61373,35.56438,44.65373,35.60438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948665582574: \"3a81bf8a-eeca-4ccc-a03c-5f50dc21cee0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":384626
+        "gn:id":384626,
+        "ovtr:id":"3a81bf8a-eeca-4ccc-a03c-5f50dc21cee0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7fcce267b2a749c2957e382b72cd4434",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310391799,
-    "wof:lastmodified":1566714777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aw Barik",
     "wof:parent_id":421199293,
     "wof:placetype":"locality",

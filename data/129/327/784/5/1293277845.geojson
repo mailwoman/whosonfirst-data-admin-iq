@@ -27,6 +27,12 @@
     "lbl:bbox":"43.56259,37.05233,43.60259,37.09233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911647424854: \"eb3506a7-a1df-451f-bfc7-00259dcd9aee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7033908
+        "gn:id":7033908,
+        "ovtr:id":"eb3506a7-a1df-451f-bfc7-00259dcd9aee"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6c48c2e57f196e09167b948eaecced75",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1293277845,
-    "wof:lastmodified":1566714259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agha Burji",
     "wof:parent_id":421182249,
     "wof:placetype":"locality",

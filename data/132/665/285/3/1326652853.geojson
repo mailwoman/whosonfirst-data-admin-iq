@@ -27,6 +27,12 @@
     "lbl:bbox":"45.72392,35.2823,45.76392,35.3223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860963402489: \"c2abb31d-87bb-40d8-86cf-ce0f5ea03471\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94931
+        "gn:id":94931,
+        "ovtr:id":"c2abb31d-87bb-40d8-86cf-ce0f5ea03471"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3fd4bb6fb81c160e3164ea36853d713a",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1326652853,
-    "wof:lastmodified":1566713906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Kawah al Qadimah",
     "wof:parent_id":1108562767,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"41.71799,36.26284,41.75799,36.30284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284470526406: \"8c312da3-a7fc-4803-a3b0-0403fb6246ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7047033
+        "gn:id":7047033,
+        "ovtr:id":"8c312da3-a7fc-4803-a3b0-0403fb6246ac"
     },
     "wof:country":"IQ",
     "wof:geomhash":"94d654a4210bea7bcaa5f2a94cafb5c7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326900739,
-    "wof:lastmodified":1566713892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zirafki",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

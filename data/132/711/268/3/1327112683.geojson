@@ -27,6 +27,12 @@
     "lbl:bbox":"44.08173,37.25127,44.12173,37.29127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471381723729: \"f349cf10-754a-41bb-af8c-6c87d6eebe3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94265
+        "gn:id":94265,
+        "ovtr:id":"f349cf10-754a-41bb-af8c-6c87d6eebe3c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2a9781bdcf887d62ec0cfc3def9e5c7d",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1327112683,
-    "wof:lastmodified":1566713925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ki Jawr",
     "wof:parent_id":1108562747,
     "wof:placetype":"locality",

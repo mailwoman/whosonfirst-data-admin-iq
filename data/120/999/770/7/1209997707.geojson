@@ -27,6 +27,12 @@
     "lbl:bbox":"43.86077,36.14295,43.90077,36.18295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481521506360: \"6667884a-ad43-4294-8ece-610783c1b5b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92404
+        "gn:id":92404,
+        "ovtr:id":"6667884a-ad43-4294-8ece-610783c1b5b2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7a0816319c54de764004eadb56d6ca64",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1209997707,
-    "wof:lastmodified":1566714490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qere Tix",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

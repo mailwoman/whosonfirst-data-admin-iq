@@ -27,6 +27,12 @@
     "lbl:bbox":"42.7512,36.22764,42.7912,36.26764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033617988095: \"21f2ef59-8fc2-4a2c-a9ea-e2b09379ad81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90399
+        "gn:id":90399,
+        "ovtr:id":"21f2ef59-8fc2-4a2c-a9ea-e2b09379ad81"
     },
     "wof:country":"IQ",
     "wof:geomhash":"44472eb9d32d991485691959988cbd0a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293174037,
-    "wof:lastmodified":1566714280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Shukkah",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

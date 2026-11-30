@@ -27,6 +27,12 @@
     "lbl:bbox":"45.12354,35.25747,45.16354,35.29747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739257718784: \"c377ac1c-ad89-4cf0-a0b7-e7899f674046\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383777
+        "gn:id":383777,
+        "ovtr:id":"c377ac1c-ad89-4cf0-a0b7-e7899f674046"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e23ada0305dde2497f7d391263daf84d",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1259605985,
-    "wof:lastmodified":1566715235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakhah Kirdahlah",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

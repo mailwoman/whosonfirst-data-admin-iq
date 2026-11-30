@@ -27,6 +27,12 @@
     "lbl:bbox":"45.57047,34.89304,45.61047,34.93304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367999592556: \"5f8f7d42-dea5-4615-895e-e3ec53602bd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98050
+        "gn:id":98050,
+        "ovtr:id":"5f8f7d42-dea5-4615-895e-e3ec53602bd9"
     },
     "wof:country":"IQ",
     "wof:geomhash":"240e4063e02d226c6b0d72c1bb203925",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243268831,
-    "wof:lastmodified":1566715141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banah Khan",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

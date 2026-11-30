@@ -27,6 +27,12 @@
     "lbl:bbox":"45.35975,35.95167,45.39975,35.99167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498308201741: \"a6df955a-a231-4aad-8d00-41dd6d636651\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676798
+        "gn:id":6676798,
+        "ovtr:id":"a6df955a-a231-4aad-8d00-41dd6d636651"
     },
     "wof:country":"IQ",
     "wof:geomhash":"066bc5041aeb2a3dab77a74bd426ed79",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1226241905,
-    "wof:lastmodified":1566715383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamalan 'Ulya",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

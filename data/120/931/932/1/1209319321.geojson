@@ -27,6 +27,12 @@
     "lbl:bbox":"45.68866,35.71809,45.72866,35.75809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454708253988: \"5a3655f6-24dd-4439-a99e-f680ad224209\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97263
+        "gn:id":97263,
+        "ovtr:id":"5a3655f6-24dd-4439-a99e-f680ad224209"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0fc91246d507440547de90d0bed42e86",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209319321,
-    "wof:lastmodified":1566714455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Day Kalah",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

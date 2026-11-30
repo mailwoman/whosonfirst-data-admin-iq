@@ -27,6 +27,12 @@
     "lbl:bbox":"44.09794,35.7679,44.13794,35.8079",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177788590650: \"498933b9-3b66-4db0-805d-7840dc150245\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383730
+        "gn:id":383730,
+        "ovtr:id":"498933b9-3b66-4db0-805d-7840dc150245"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3dbecf5cb502b693e2be9f5ff7b51a98",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226624267,
-    "wof:lastmodified":1566715415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirawah",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

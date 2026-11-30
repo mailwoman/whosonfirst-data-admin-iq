@@ -27,6 +27,12 @@
     "lbl:bbox":"43.95578,36.69216,43.99578,36.73216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106263058520: \"3d74a17d-5c81-4206-80eb-67d7922b46e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445686
+        "gn:id":445686,
+        "ovtr:id":"3d74a17d-5c81-4206-80eb-67d7922b46e6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0550dfd77f2ba2280044c34d67ee0062",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1343634529,
-    "wof:lastmodified":1566713965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dizawki",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

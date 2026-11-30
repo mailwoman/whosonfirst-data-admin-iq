@@ -27,6 +27,12 @@
     "lbl:bbox":"45.02354,35.78272,45.06354,35.82272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558704216362: \"1e772eaf-1aae-4671-8d16-7a681a46fce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7426217
+        "gn:id":7426217,
+        "ovtr:id":"1e772eaf-1aae-4671-8d16-7a681a46fce5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"4553c11556eb57e3f44152c7f61f71c2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209313807,
-    "wof:lastmodified":1566714456,
+    "wof:lastmodified":1796066469,
     "wof:name":"'Aysa Paki",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

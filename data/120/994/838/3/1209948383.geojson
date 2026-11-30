@@ -27,6 +27,12 @@
     "lbl:bbox":"45.17836,35.98844,45.21836,36.02844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075516238339: \"d8cf1b10-c4db-4940-bf01-4c598228aecd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429556
+        "gn:id":8429556,
+        "ovtr:id":"d8cf1b10-c4db-4940-bf01-4c598228aecd"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dbb8956feb76921efbaa4fba90bd0cae",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209948383,
-    "wof:lastmodified":1566714550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Shinke",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.39715,35.07577,45.43715,35.11577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346401574737: \"09bf7e0c-88bb-4224-a018-67b354b98eaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97971
+        "gn:id":97971,
+        "ovtr:id":"09bf7e0c-88bb-4224-a018-67b354b98eaa"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9d06f982e64fb43ec648190a44921e84",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1343761129,
-    "wof:lastmodified":1566714018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barawahl",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

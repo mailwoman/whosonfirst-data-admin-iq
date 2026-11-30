@@ -27,6 +27,12 @@
     "lbl:bbox":"45.17823,34.08179,45.21823,34.12179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086026071193: \"55635598-ae01-4688-940a-dcb5ae1d903b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6928200
+        "gn:id":6928200,
+        "ovtr:id":"55635598-ae01-4688-940a-dcb5ae1d903b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9c85d139fe33b0d55584e51dcbd30d24",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276210285,
-    "wof:lastmodified":1566714327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qadir Jawamir",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

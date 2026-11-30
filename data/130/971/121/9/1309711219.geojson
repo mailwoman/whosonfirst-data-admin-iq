@@ -27,6 +27,12 @@
     "lbl:bbox":"45.78148,35.78494,45.82148,35.82494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258233427040: \"23f59134-5e53-42a3-aa65-2939ef16972a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90653
+        "gn:id":90653,
+        "ovtr:id":"23f59134-5e53-42a3-aa65-2939ef16972a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8eb79a9b7725777ad017791dc8accd79",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1309711219,
-    "wof:lastmodified":1566714930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siyakuwayz",
     "wof:parent_id":1108562765,
     "wof:placetype":"locality",

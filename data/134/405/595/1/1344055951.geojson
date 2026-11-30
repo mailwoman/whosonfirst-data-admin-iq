@@ -27,6 +27,12 @@
     "lbl:bbox":"45.09865,35.38511,45.13865,35.42511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099594177964: \"f078e693-b512-41ee-b036-c6222d5c0001\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95950
+        "gn:id":95950,
+        "ovtr:id":"f078e693-b512-41ee-b036-c6222d5c0001"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6814596a19746082152bcf7bea8fd46c",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1344055951,
-    "wof:lastmodified":1566714076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hashahzini",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

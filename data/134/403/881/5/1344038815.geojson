@@ -27,6 +27,12 @@
     "lbl:bbox":"44.31131,36.69103,44.35131,36.73103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896546170498: \"51ad00f8-e592-435a-bb0a-b12d8192dd1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446720
+        "gn:id":446720,
+        "ovtr:id":"51ad00f8-e592-435a-bb0a-b12d8192dd1f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"470977e3844801069be550291cd75b4b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1344038815,
-    "wof:lastmodified":1566714082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cafirekan",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

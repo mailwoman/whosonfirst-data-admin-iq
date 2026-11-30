@@ -27,6 +27,12 @@
     "lbl:bbox":"43.15433,36.55646,43.19433,36.59646",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088684755310: \"bf37a75f-22c5-47fc-bf35-fbfccb4d5854\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97397
+        "gn:id":97397,
+        "ovtr:id":"bf37a75f-22c5-47fc-bf35-fbfccb4d5854"
     },
     "wof:country":"IQ",
     "wof:geomhash":"edde85674b2a4c0062a9a2af798a9f07",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209899157,
-    "wof:lastmodified":1566714576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chiqlu",
     "wof:parent_id":1108562629,
     "wof:placetype":"locality",

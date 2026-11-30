@@ -27,6 +27,12 @@
     "lbl:bbox":"44.71741,36.61252,44.75741,36.65252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015180475297: \"cc90ba5c-d077-4832-8a52-6c7a92956664\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96360
+        "gn:id":96360,
+        "ovtr:id":"cc90ba5c-d077-4832-8a52-6c7a92956664"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9246ebf50da2112dde75956de56d7df4",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209897373,
-    "wof:lastmodified":1566714575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kawayrtik",
     "wof:parent_id":1108562749,
     "wof:placetype":"locality",

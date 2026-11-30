@@ -27,6 +27,12 @@
     "lbl:bbox":"45.26569,35.64106,45.30569,35.68106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128594911265: \"116cafdc-8910-46b5-bfd1-ab394b94dc71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92474
+        "gn:id":92474,
+        "ovtr:id":"116cafdc-8910-46b5-bfd1-ab394b94dc71"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f5cc4518e8cc936fff2ce8fba4851abe",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310105001,
-    "wof:lastmodified":1566714803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qamar Tili",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

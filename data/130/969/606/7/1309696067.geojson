@@ -27,6 +27,12 @@
     "lbl:bbox":"45.29056,34.33743,45.33056,34.37743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802817309641: \"59b744d6-5d89-4d99-80bd-075c2c328d2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6928235
+        "gn:id":6928235,
+        "ovtr:id":"59b744d6-5d89-4d99-80bd-075c2c328d2f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c83c2cee0a1f8898d7ca37348e44e760",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309696067,
-    "wof:lastmodified":1566714942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramadan 'Abd Allah Fattah",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

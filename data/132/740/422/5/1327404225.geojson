@@ -27,6 +27,12 @@
     "lbl:bbox":"43.52598,36.60444,43.56598,36.64444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405155381468: \"d4131f73-893d-4c3c-a268-d7d2b46f4c69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445919
+        "gn:id":445919,
+        "ovtr:id":"d4131f73-893d-4c3c-a268-d7d2b46f4c69"
     },
     "wof:country":"IQ",
     "wof:geomhash":"746ffd2e9f697447c8960c5f10a2deab",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1327404225,
-    "wof:lastmodified":1566713833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daratu Khazir",
     "wof:parent_id":421172365,
     "wof:placetype":"locality",

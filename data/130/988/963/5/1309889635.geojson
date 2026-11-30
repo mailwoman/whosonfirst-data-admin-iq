@@ -27,6 +27,12 @@
     "lbl:bbox":"45.41721,34.51462,45.45721,34.55462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665129557433: \"2cf4a116-555f-4e01-a294-43010a64abd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7405836
+        "gn:id":7405836,
+        "ovtr:id":"2cf4a116-555f-4e01-a294-43010a64abd4"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b5f17d6f36f8a5bba8ea771be074c6b4",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1309889635,
-    "wof:lastmodified":1566714954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Markaz Shaykh",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

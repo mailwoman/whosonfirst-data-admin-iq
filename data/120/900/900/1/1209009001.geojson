@@ -27,6 +27,12 @@
     "lbl:bbox":"45.20499,35.098,45.24499,35.138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021560740092: \"02085f94-5ea5-4a4d-ba48-43af1c94d50a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7330142
+        "gn:id":7330142,
+        "ovtr:id":"02085f94-5ea5-4a4d-ba48-43af1c94d50a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"817510b92bbcdddf1f45140999cf5930",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209009001,
-    "wof:lastmodified":1566714460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Masawi Rahim Agha",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"43.87278,36.72663,43.91278,36.76663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568469377198: \"0291628f-ba74-4995-8997-73a9aaa0c5d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6982983
+        "gn:id":6982983,
+        "ovtr:id":"0291628f-ba74-4995-8997-73a9aaa0c5d5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"66138280210a64e24d6da8011fdea807",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276843305,
-    "wof:lastmodified":1667247819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarmah as Sufla",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

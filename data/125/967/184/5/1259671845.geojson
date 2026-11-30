@@ -27,6 +27,12 @@
     "lbl:bbox":"44.13057,35.91166,44.17057,35.95166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973777042366: \"d2ff5737-f548-447a-9a26-c7f1023a76a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97523
+        "gn:id":97523,
+        "ovtr:id":"d2ff5737-f548-447a-9a26-c7f1023a76a8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cafee8b021a05606791c7f3ea00669d5",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259671845,
-    "wof:lastmodified":1566715232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burijah",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

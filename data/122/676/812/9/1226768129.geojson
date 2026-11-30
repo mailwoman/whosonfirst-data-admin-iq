@@ -27,6 +27,12 @@
     "lbl:bbox":"45.47515,34.75363,45.51515,34.79363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131300927414: \"13f90191-56a5-492e-86e0-d528051ffb99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92670
+        "gn:id":92670,
+        "ovtr:id":"13f90191-56a5-492e-86e0-d528051ffb99"
     },
     "wof:country":"IQ",
     "wof:geomhash":"aee33f98a6d369d4b49c37bdbf149216",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1226768129,
-    "wof:lastmodified":1566715370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal`at Tabah as Sufla",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

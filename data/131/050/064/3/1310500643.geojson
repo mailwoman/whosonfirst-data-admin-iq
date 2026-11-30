@@ -27,6 +27,12 @@
     "lbl:bbox":"45.06094,34.99017,45.10094,35.03017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072558773691: \"f965b9c5-2479-4ac5-a482-33bf142259a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94576
+        "gn:id":94576,
+        "ovtr:id":"f965b9c5-2479-4ac5-a482-33bf142259a1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"420b831a13c553908967be1b4fe5ae5d",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310500643,
-    "wof:lastmodified":1566714819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Rawuf Agha",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"44.72395,31.93853,44.76395,31.97853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490617085030: \"7677478e-2c0e-431d-a786-fcac8b2100c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":386173
+        "gn:id":386173,
+        "ovtr:id":"7677478e-2c0e-431d-a786-fcac8b2100c7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"12894fe6e58fc2b7848e61207a9ae7be",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343763097,
-    "wof:lastmodified":1566714016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sayyid Talib",
     "wof:parent_id":421181959,
     "wof:placetype":"locality",

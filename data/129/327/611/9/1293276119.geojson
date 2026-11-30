@@ -27,6 +27,12 @@
     "lbl:bbox":"45.24215,34.30899,45.28215,34.34899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341001261877: \"fd27dded-de19-40cb-ad8a-1651bc6f958e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98664
+        "gn:id":98664,
+        "ovtr:id":"fd27dded-de19-40cb-ad8a-1651bc6f958e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d0378a27b511176c3d51f1a1abbfbae1",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293276119,
-    "wof:lastmodified":1566714259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibrahim al 'Ali",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

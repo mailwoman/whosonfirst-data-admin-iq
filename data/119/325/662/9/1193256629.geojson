@@ -27,6 +27,12 @@
     "lbl:bbox":"43.66238,35.82408,43.70238,35.86408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358976298137: \"e7b68fff-671e-45c5-9bb7-20bcdc42bf94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96861
+        "gn:id":96861,
+        "ovtr:id":"e7b68fff-671e-45c5-9bb7-20bcdc42bf94"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f2e6645722b7a37c89414a66e62d15aa",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193256629,
-    "wof:lastmodified":1566714635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Du Shwan",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.40141,35.59328,45.44141,35.63328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348221404884: \"841e14ab-d9de-4b2f-ae7d-9bdcdf11fc63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97220
+        "gn:id":97220,
+        "ovtr:id":"841e14ab-d9de-4b2f-ae7d-9bdcdf11fc63"
     },
     "wof:country":"IQ",
     "wof:geomhash":"60110d76da279a1bd8308ae6c031411c",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1226247491,
-    "wof:lastmodified":1566715382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daraban",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

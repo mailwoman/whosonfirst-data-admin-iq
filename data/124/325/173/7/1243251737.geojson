@@ -27,6 +27,12 @@
     "lbl:bbox":"44.01056,36.3835,44.05056,36.4235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816090427836: \"bef8c904-d996-4230-a677-d0399e5ef106\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97178
+        "gn:id":97178,
+        "ovtr:id":"bef8c904-d996-4230-a677-d0399e5ef106"
     },
     "wof:country":"IQ",
     "wof:geomhash":"41acb555b40be26bbb4b4e88eaa82f96",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243251737,
-    "wof:lastmodified":1566715063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darbandi Saydan",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

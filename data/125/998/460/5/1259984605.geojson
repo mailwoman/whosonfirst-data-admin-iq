@@ -27,6 +27,12 @@
     "lbl:bbox":"45.32508,35.03694,45.36508,35.07694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169738607626: \"e0afb1a0-3ca8-44ed-8269-bae06750a903\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7330192
+        "gn:id":7330192,
+        "ovtr:id":"e0afb1a0-3ca8-44ed-8269-bae06750a903"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5dd9ef899c3dc81ebc1eae9278455bbf",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259984605,
-    "wof:lastmodified":1566715158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jiya Jarmu",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

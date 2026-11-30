@@ -27,6 +27,12 @@
     "lbl:bbox":"42.93871,36.70127,42.97871,36.74127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232374137975: \"e66483e3-c152-4a69-9ff7-24d4784ec923\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":384900
+        "gn:id":384900,
+        "ovtr:id":"e66483e3-c152-4a69-9ff7-24d4784ec923"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3890e0ef774e660d0fbaaeb42838121e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327207097,
-    "wof:lastmodified":1566713930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Janbur",
     "wof:parent_id":1108562629,
     "wof:placetype":"locality",

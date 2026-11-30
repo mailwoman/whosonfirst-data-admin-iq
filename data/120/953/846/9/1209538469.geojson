@@ -27,6 +27,12 @@
     "lbl:bbox":"45.01919,35.64974,45.05919,35.68974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439438553893: \"06ca5e99-631d-4f50-a60e-e397e5c6d643\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":93991
+        "gn:id":93991,
+        "ovtr:id":"06ca5e99-631d-4f50-a60e-e397e5c6d643"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0379b587405c32181b5015c9842b91b4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209538469,
-    "wof:lastmodified":1566714462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lazban",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

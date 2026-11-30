@@ -27,6 +27,12 @@
     "lbl:bbox":"44.18673,36.6688,44.22673,36.7088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268418960320: \"742db22d-ef2e-453a-932a-50a8c6c6fa58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446649
+        "gn:id":446649,
+        "ovtr:id":"742db22d-ef2e-453a-932a-50a8c6c6fa58"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9042e5302b49a63c16e37583f5d856df",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1326900765,
-    "wof:lastmodified":1566713891,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bibi",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

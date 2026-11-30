@@ -27,6 +27,12 @@
     "lbl:bbox":"44.04417,36.7105,44.08417,36.7505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547998382667: \"e8296711-6269-48fb-9911-5d5d2fdda616\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8677420
+        "gn:id":8677420,
+        "ovtr:id":"e8296711-6269-48fb-9911-5d5d2fdda616"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dcc29fe2ba454e7f07905c7f4bb25e21",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343443893,
-    "wof:lastmodified":1566714115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarokani",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

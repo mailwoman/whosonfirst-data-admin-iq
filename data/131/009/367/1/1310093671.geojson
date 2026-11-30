@@ -27,6 +27,12 @@
     "lbl:bbox":"44.64503,36.65454,44.68503,36.69454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386801744016: \"9ae40caf-d6e8-4893-94b4-fb1ed7af5b3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96941
+        "gn:id":96941,
+        "ovtr:id":"9ae40caf-d6e8-4893-94b4-fb1ed7af5b3f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"689bde1e82712ee9aff1000dd275e7a1",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310093671,
-    "wof:lastmodified":1566714758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dawl Balis",
     "wof:parent_id":1108562749,
     "wof:placetype":"locality",

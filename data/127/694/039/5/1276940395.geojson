@@ -27,6 +27,12 @@
     "lbl:bbox":"44.70486,34.99478,44.74486,35.03478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477734608795: \"d47dffa9-fbc0-413e-933e-e89d7b4a46d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94238
+        "gn:id":94238,
+        "ovtr:id":"d47dffa9-fbc0-413e-933e-e89d7b4a46d3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f1d1fcdd7b3ccbd3c32d7e1cdbd72409",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276940395,
-    "wof:lastmodified":1566714359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumayi",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

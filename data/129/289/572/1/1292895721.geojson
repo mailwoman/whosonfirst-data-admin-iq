@@ -28,6 +28,12 @@
     "lbl:bbox":"46.53444,31.25278,46.57444,31.29278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196887844461: \"5c552bde-74ab-455e-abe3-5ea9e3bc7cec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98866
+        "gn:id":98866,
+        "ovtr:id":"5c552bde-74ab-455e-abe3-5ea9e3bc7cec"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6ae79a366b5863217fcd6a795784b74a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292895721,
-    "wof:lastmodified":1566714164,
+    "wof:lastmodified":1796066469,
     "wof:name":"An Nahar",
     "wof:parent_id":421172357,
     "wof:placetype":"locality",

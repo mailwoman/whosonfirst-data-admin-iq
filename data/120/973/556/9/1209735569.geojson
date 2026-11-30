@@ -27,6 +27,12 @@
     "lbl:bbox":"42.94809,36.74839,42.98809,36.78839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322817879942: \"be912a0d-6889-4f80-a67b-7c7c79faec2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94507
+        "gn:id":94507,
+        "ovtr:id":"be912a0d-6889-4f80-a67b-7c7c79faec2f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"34fa7ed1348ccb4b540d1f22114d7159",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1209735569,
-    "wof:lastmodified":1566714571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khurshinah",
     "wof:parent_id":1108562637,
     "wof:placetype":"locality",

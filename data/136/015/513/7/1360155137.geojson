@@ -27,6 +27,12 @@
     "lbl:bbox":"43.01671,36.24432,43.05671,36.28432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936613513981: \"bb2add0a-1068-4941-96db-50053a3312d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90904
+        "gn:id":90904,
+        "ovtr:id":"bb2add0a-1068-4941-96db-50053a3312d8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f9942d704a7bca4ff0d2cf49bdf9a601",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360155137,
-    "wof:lastmodified":1566714850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat ash Shaykh Yunus",
     "wof:parent_id":1108562633,
     "wof:placetype":"locality",

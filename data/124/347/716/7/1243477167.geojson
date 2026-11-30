@@ -27,6 +27,12 @@
     "lbl:bbox":"45.65912,35.2828,45.69912,35.3228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885230335633: \"e876c22d-57c5-4540-bca6-d98d66560042\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89521
+        "gn:id":89521,
+        "ovtr:id":"e876c22d-57c5-4540-bca6-d98d66560042"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fada9901b8abac45221fd837c0190f6f",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243477167,
-    "wof:lastmodified":1566715056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarayan al Qadimah",
     "wof:parent_id":1108562767,
     "wof:placetype":"locality",

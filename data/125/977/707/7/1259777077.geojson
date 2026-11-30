@@ -27,6 +27,12 @@
     "lbl:bbox":"44.90954,33.93349,44.94954,33.97349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981211899746: \"9a6347ad-2d9c-4d55-b6a6-203dfcd070e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6784030
+        "gn:id":6784030,
+        "ovtr:id":"9a6347ad-2d9c-4d55-b6a6-203dfcd070e5"
     },
     "wof:country":"IQ",
     "wof:geomhash":"bc712be3700f26b3517eaf634d583ef8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259777077,
-    "wof:lastmodified":1566715183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Ibrahim Khallaf",
     "wof:parent_id":421184253,
     "wof:placetype":"locality",

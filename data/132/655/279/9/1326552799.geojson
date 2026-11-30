@@ -27,6 +27,12 @@
     "lbl:bbox":"45.34467,35.1098,45.38467,35.1498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597597718289: \"3d5f8788-d0c7-4115-88a1-9f70a7bbe896\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97198
+        "gn:id":97198,
+        "ovtr:id":"3d5f8788-d0c7-4115-88a1-9f70a7bbe896"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fd7e4a6d6530b82db9fccca5458ba0c8",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1326552799,
-    "wof:lastmodified":1566713884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darawar Khuwaru",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

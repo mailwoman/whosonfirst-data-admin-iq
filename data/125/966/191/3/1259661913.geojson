@@ -27,6 +27,12 @@
     "lbl:bbox":"44.38417,36.39975,44.42417,36.43975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797119455510: \"3c5bd536-217e-49a2-bb92-49dc349653cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446343
+        "gn:id":446343,
+        "ovtr:id":"3c5bd536-217e-49a2-bb92-49dc349653cf"
     },
     "wof:country":"IQ",
     "wof:geomhash":"093a271877ec39de8bfd742b1c9b057e",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1259661913,
-    "wof:lastmodified":1566715224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerwan",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

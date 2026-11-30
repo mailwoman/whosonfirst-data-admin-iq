@@ -27,6 +27,12 @@
     "lbl:bbox":"44.84428,34.56706,44.88428,34.60706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688548109311: \"d4e4cda2-e2c2-4d14-baff-2a4f8bdcf373\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98295
+        "gn:id":98295,
+        "ovtr:id":"d4e4cda2-e2c2-4d14-baff-2a4f8bdcf373"
     },
     "wof:country":"IQ",
     "wof:geomhash":"907741e0706e0fd3e6a1b4bf962cabcc",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259777067,
-    "wof:lastmodified":1566715182,
+    "wof:lastmodified":1796066469,
     "wof:name":"'Ayn Shukur",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

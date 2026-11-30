@@ -27,6 +27,12 @@
     "lbl:bbox":"45.04141,34.47343,45.08141,34.51343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784648818780: \"5256c4a1-3cff-4809-8139-20e5410a54b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90294
+        "gn:id":90294,
+        "ovtr:id":"5256c4a1-3cff-4809-8139-20e5410a54b2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dbcea625934028a978c044a7a575b16d",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310389067,
-    "wof:lastmodified":1566714749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapah Saray",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

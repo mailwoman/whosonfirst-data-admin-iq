@@ -27,6 +27,12 @@
     "lbl:bbox":"44.70064,36.37301,44.74064,36.41301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197873186112: \"fb888ae9-1cf4-49f4-8a0b-64fd16ceac9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91163
+        "gn:id":91163,
+        "ovtr:id":"fb888ae9-1cf4-49f4-8a0b-64fd16ceac9f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"88173aad18d8878dc6e44c532c506827",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1225849901,
-    "wof:lastmodified":1566715439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shakele",
     "wof:parent_id":1108562755,
     "wof:placetype":"locality",

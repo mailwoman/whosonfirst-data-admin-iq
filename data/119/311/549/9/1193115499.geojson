@@ -27,6 +27,12 @@
     "lbl:bbox":"44.16352,36.86459,44.20352,36.90459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996345047378: \"47d0a7fb-4b4c-4d2c-bc51-21c3178b9b1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":447003
+        "gn:id":447003,
+        "ovtr:id":"47d0a7fb-4b4c-4d2c-bc51-21c3178b9b1d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"5a7f98c4f6e496fe9697c24649563dcc",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1193115499,
-    "wof:lastmodified":1566714649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Dayr",
     "wof:parent_id":1108562747,
     "wof:placetype":"locality",

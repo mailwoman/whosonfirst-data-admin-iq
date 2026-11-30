@@ -27,6 +27,12 @@
     "lbl:bbox":"45.11684,34.4061,45.15684,34.4461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202686787175: \"b0402004-6729-4ada-a8a0-ef35792184c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90305
+        "gn:id":90305,
+        "ovtr:id":"b0402004-6729-4ada-a8a0-ef35792184c8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"da0d30eba91e90191e46767ff2a9e0f1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226237689,
-    "wof:lastmodified":1566715379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapah Charmi",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

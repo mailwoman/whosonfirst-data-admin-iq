@@ -27,6 +27,12 @@
     "lbl:bbox":"44.35471,36.62139,44.39471,36.66139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132700284992: \"e0c97094-f403-4188-be04-2002195d0358\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446726
+        "gn:id":446726,
+        "ovtr:id":"e0c97094-f403-4188-be04-2002195d0358"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0bbb6ec4093ad4050340dfe56b4461c6",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1309690411,
-    "wof:lastmodified":1566714940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Layrah Mir",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

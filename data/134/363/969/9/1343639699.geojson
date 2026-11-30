@@ -27,6 +27,12 @@
     "lbl:bbox":"44.37732,35.98915,44.41732,36.02915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841364110760: \"954b4953-9b51-4ddd-9716-df76e9ca16e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97743
+        "gn:id":97743,
+        "ovtr:id":"954b4953-9b51-4ddd-9716-df76e9ca16e4"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9de4dbe7df470c4dbed96c1250fbd2e7",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1343639699,
-    "wof:lastmodified":1566713967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayiz Agha",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

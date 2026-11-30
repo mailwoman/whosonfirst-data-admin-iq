@@ -27,6 +27,12 @@
     "lbl:bbox":"43.36333,36.54667,43.40333,36.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590898764773: \"48e6189d-2acd-4562-91d2-d9e2db59bd29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89464
+        "gn:id":89464,
+        "ovtr:id":"48e6189d-2acd-4562-91d2-d9e2db59bd29"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cbe8f3931f95f26a9b258f7504a49667",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209488541,
-    "wof:lastmodified":1566714493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaylkan",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

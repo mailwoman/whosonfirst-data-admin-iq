@@ -26,6 +26,12 @@
     "lbl:bbox":"44.79154,35.04965,44.83154,35.08965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009299559675: \"beb39ee5-888c-4666-aa17-a2c11f57183b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98274
+        "gn:id":98274,
+        "ovtr:id":"beb39ee5-888c-4666-aa17-a2c11f57183b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"01c4d1502ddc7f0271b20710a0f70907",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226047449,
-    "wof:lastmodified":1566715331,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aziz Bak",
     "wof:parent_id":1108562657,
     "wof:placetype":"locality",

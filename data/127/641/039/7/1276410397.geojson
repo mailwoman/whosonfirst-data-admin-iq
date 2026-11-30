@@ -27,6 +27,12 @@
     "lbl:bbox":"43.02156,36.64137,43.06156,36.68137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785537092672: \"47ef5b62-83fd-4ff5-86e6-7fa6219bb6d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95925
+        "gn:id":95925,
+        "ovtr:id":"47ef5b62-83fd-4ff5-86e6-7fa6219bb6d6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"15584c345c5e1adfe79dee4192c1150b",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276410397,
-    "wof:lastmodified":1566714405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hatarah",
     "wof:parent_id":1108562629,
     "wof:placetype":"locality",

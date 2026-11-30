@@ -27,6 +27,12 @@
     "lbl:bbox":"45.08028,34.04913,45.12028,34.08913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820256779854: \"bbadb1f3-4f74-4930-ba05-54a2c8b4eaa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6928119
+        "gn:id":6928119,
+        "ovtr:id":"bbadb1f3-4f74-4930-ba05-54a2c8b4eaa2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"47ba5eae874509378cacb475ad833eea",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260069265,
-    "wof:lastmodified":1566714684,
+    "wof:lastmodified":1796066469,
     "wof:name":"An Nuwwarah al Ula",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

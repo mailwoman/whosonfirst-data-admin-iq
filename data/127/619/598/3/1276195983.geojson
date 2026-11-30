@@ -27,6 +27,12 @@
     "lbl:bbox":"43.78925,36.60239,43.82925,36.64239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8374900451449: \"5000c96c-2975-4a8a-a6ee-69fcf9cf0b01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445652
+        "gn:id":445652,
+        "ovtr:id":"5000c96c-2975-4a8a-a6ee-69fcf9cf0b01"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2424eea639e0db66cfc37c7e438e9c5c",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276195983,
-    "wof:lastmodified":1566714330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zilkah Fakhir",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

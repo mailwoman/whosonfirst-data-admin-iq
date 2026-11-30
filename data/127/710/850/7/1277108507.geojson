@@ -27,6 +27,12 @@
     "lbl:bbox":"45.13663,34.91768,45.17663,34.95768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367318854314: \"9bf93163-4b05-4dbb-978e-c30c6cd28f85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95036
+        "gn:id":95036,
+        "ovtr:id":"9bf93163-4b05-4dbb-978e-c30c6cd28f85"
     },
     "wof:country":"IQ",
     "wof:geomhash":"195c6363eeac161d83d769995744d37c",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1277108507,
-    "wof:lastmodified":1566714448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kake Bira",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

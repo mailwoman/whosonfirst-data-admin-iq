@@ -27,6 +27,12 @@
     "lbl:bbox":"43.20847,36.51325,43.24847,36.55325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035957822017: \"82dbad08-a2a1-454b-8d00-377b6df176f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97914
+        "gn:id":97914,
+        "ovtr:id":"82dbad08-a2a1-454b-8d00-377b6df176f2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7a1eff850efd7591e39b3f38dd6ec3d8",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343732621,
-    "wof:lastmodified":1566714095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Birmah",
     "wof:parent_id":1108562629,
     "wof:placetype":"locality",

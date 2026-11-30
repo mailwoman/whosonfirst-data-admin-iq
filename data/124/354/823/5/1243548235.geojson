@@ -27,6 +27,12 @@
     "lbl:bbox":"45.09918,34.46913,45.13918,34.50913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321754089356: \"3b13542a-31a1-479c-8298-2036cb584a51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90198
+        "gn:id":90198,
+        "ovtr:id":"3b13542a-31a1-479c-8298-2036cb584a51"
     },
     "wof:country":"IQ",
     "wof:geomhash":"75c6d08f7a8fe48b3a12a0e31908fd28",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243548235,
-    "wof:lastmodified":1566714984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazah Shar",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

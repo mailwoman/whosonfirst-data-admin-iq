@@ -27,6 +27,12 @@
     "lbl:bbox":"45.67915,35.1927,45.71915,35.2327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174117262947: \"a12a4d6c-24ba-4abc-8fc6-a6239b918b55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97344
+        "gn:id":97344,
+        "ovtr:id":"a12a4d6c-24ba-4abc-8fc6-a6239b918b55"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f5d8d2f923663567f9b269c8b315f89a",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1260102999,
-    "wof:lastmodified":1566714705,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chinarah",
     "wof:parent_id":1108562767,
     "wof:placetype":"locality",

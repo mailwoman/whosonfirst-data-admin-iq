@@ -27,6 +27,12 @@
     "lbl:bbox":"43.88981,36.23098,43.92981,36.27098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409835163949: \"1af125a7-686e-4949-929c-9b705f695f0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91844
+        "gn:id":91844,
+        "ovtr:id":"1af125a7-686e-4949-929c-9b705f695f0b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dc2eb63eba5c8fb94ab70b79f3f684b6",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1260371535,
-    "wof:lastmodified":1566714678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabiran al Kabir",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

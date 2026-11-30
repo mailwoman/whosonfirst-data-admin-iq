@@ -27,6 +27,12 @@
     "lbl:bbox":"43.92826,36.53805,43.96826,36.57805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888467103893: \"8ba0a644-269f-4bd7-b8db-27de56b359d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,7 +79,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91492
+        "gn:id":91492,
+        "ovtr:id":"8ba0a644-269f-4bd7-b8db-27de56b359d7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"06e1d70c890495295f03096295124264",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1193110359,
-    "wof:lastmodified":1566714648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surkan",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

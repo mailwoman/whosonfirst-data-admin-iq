@@ -27,6 +27,12 @@
     "lbl:bbox":"43.46016,36.63702,43.50016,36.67702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254150308619: \"6d42fd86-eca5-4617-9383-34f0f353a3b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89405
+        "gn:id":89405,
+        "ovtr:id":"6d42fd86-eca5-4617-9383-34f0f353a3b3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"171314f61d14fe7251db7a0d9a2f41dd",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276209377,
-    "wof:lastmodified":1566714346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaniwah Ghazi",
     "wof:parent_id":421172365,
     "wof:placetype":"locality",

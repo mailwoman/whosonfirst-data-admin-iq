@@ -27,6 +27,12 @@
     "lbl:bbox":"42.33296,36.33057,42.37296,36.37057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837493219215: \"4bf2f8e7-f72d-4b91-904d-37c0e4c1a44b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6786601
+        "gn:id":6786601,
+        "ovtr:id":"4bf2f8e7-f72d-4b91-904d-37c0e4c1a44b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7a5751b7dfec4dba6d156a05e3c6c640",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327107705,
-    "wof:lastmodified":1566713918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tall Arhal",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

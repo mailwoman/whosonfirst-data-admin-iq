@@ -27,6 +27,12 @@
     "lbl:bbox":"44.76615,36.50713,44.80615,36.54713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525887134953: \"cee6d499-5217-4152-8bae-044cdc1820a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429277
+        "gn:id":8429277,
+        "ovtr:id":"cee6d499-5217-4152-8bae-044cdc1820a8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"77c9949da4af20b6513924db819b1df7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343240445,
-    "wof:lastmodified":1566714009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chneran",
     "wof:parent_id":890445495,
     "wof:placetype":"locality",

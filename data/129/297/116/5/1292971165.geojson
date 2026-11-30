@@ -27,6 +27,12 @@
     "lbl:bbox":"43.33385,36.52833,43.37385,36.56833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519245575161: \"89bb5eb7-ecb6-4c84-9557-4f99c259d8ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6999648
+        "gn:id":6999648,
+        "ovtr:id":"89bb5eb7-ecb6-4c84-9557-4f99c259d8ed"
     },
     "wof:country":"IQ",
     "wof:geomhash":"85fc113ebfda59315ee5ee94365e90bb",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1292971165,
-    "wof:lastmodified":1566714247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Sindik",
     "wof:parent_id":421172365,
     "wof:placetype":"locality",

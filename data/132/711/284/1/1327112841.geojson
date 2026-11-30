@@ -27,6 +27,12 @@
     "lbl:bbox":"44.20987,36.58007,44.24987,36.62007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456763891138: \"d48bc244-f9cd-432a-954c-33f9a4ed5f6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446622
+        "gn:id":446622,
+        "ovtr:id":"d48bc244-f9cd-432a-954c-33f9a4ed5f6d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7202019d5e02bbd91f90e1ea5bd01f72",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1327112841,
-    "wof:lastmodified":1566713926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kani Tawuk",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

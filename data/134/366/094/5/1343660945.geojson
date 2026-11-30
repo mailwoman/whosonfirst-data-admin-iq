@@ -27,6 +27,12 @@
     "lbl:bbox":"44.85812,35.17855,44.89812,35.21855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439876573782: \"72f5dafc-c859-4923-94ac-d4379939313f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":97407
+        "gn:id":97407,
+        "ovtr:id":"72f5dafc-c859-4923-94ac-d4379939313f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e698265da0ebaf9f901d6daf3ab45649",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343660945,
-    "wof:lastmodified":1566714038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cham Surkhab",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

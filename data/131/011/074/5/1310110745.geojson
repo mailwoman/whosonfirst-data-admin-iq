@@ -27,6 +27,12 @@
     "lbl:bbox":"44.745,35.51889,44.785,35.55889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482458275862: \"6a60fcc9-9e33-46b8-a053-a794faebfc5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98049
+        "gn:id":98049,
+        "ovtr:id":"6a60fcc9-9e33-46b8-a053-a794faebfc5a"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6a92077c8035de9b0a5eb5a07cb0b975",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310110745,
-    "wof:lastmodified":1566714790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangard",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

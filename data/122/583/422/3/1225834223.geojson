@@ -27,6 +27,12 @@
     "lbl:bbox":"45.25847,34.50626,45.29847,34.54626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276727433135: \"8aabdd18-3d80-48eb-af83-11772c41aede\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95362
+        "gn:id":95362,
+        "ovtr:id":"8aabdd18-3d80-48eb-af83-11772c41aede"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e0776bfaac64cbf06762504781eda0a1",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1225834223,
-    "wof:lastmodified":1566715443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jabrad",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

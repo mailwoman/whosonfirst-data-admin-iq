@@ -27,6 +27,12 @@
     "lbl:bbox":"45.22651,34.90873,45.26651,34.94873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870377829359: \"d470802e-2d6d-4d99-a87e-57d6a1395a5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91498
+        "gn:id":91498,
+        "ovtr:id":"d470802e-2d6d-4d99-a87e-57d6a1395a5d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"040e4b4e80cb362f5ef6b5bb47e15469",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276154777,
-    "wof:lastmodified":1566714403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarkal Khusraw",
     "wof:parent_id":1108562659,
     "wof:placetype":"locality",

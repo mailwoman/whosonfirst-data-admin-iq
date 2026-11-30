@@ -27,6 +27,12 @@
     "lbl:bbox":"44.08622,36.69467,44.12622,36.73467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735349366402: \"01f4a8ea-caee-47ab-a4b7-241f1def79db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8677530
+        "gn:id":8677530,
+        "ovtr:id":"01f4a8ea-caee-47ab-a4b7-241f1def79db"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f94ee994d9f819553280e4f67cc67a8f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293360657,
-    "wof:lastmodified":1566714137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruilik Upper",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

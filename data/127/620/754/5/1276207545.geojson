@@ -27,6 +27,12 @@
     "lbl:bbox":"43.83719,36.99103,43.87719,37.03103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998525272191: \"812302f8-2237-42d0-b646-a43333277e6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98093
+        "gn:id":98093,
+        "ovtr:id":"812302f8-2237-42d0-b646-a43333277e6e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e755103598a90754f455860c042f0d4f",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276207545,
-    "wof:lastmodified":1566714346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balindah",
     "wof:parent_id":1108562747,
     "wof:placetype":"locality",

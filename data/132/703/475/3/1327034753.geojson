@@ -27,6 +27,12 @@
     "lbl:bbox":"45.2395,35.40929,45.2795,35.44929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769804945098: \"c23570ba-8092-4ca1-b828-4011cc80042d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94159
+        "gn:id":94159,
+        "ovtr:id":"c23570ba-8092-4ca1-b828-4011cc80042d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f966970048daa4a2a981b5b7f37d6508",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1327034753,
-    "wof:lastmodified":1566713863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kunah Kawtir",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

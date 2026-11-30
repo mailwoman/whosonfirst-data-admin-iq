@@ -27,6 +27,12 @@
     "lbl:bbox":"45.20507,36.11417,45.24507,36.15417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709924566042: \"32c8e5d5-398e-4bfb-bd1e-e6d9dd843865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8431424
+        "gn:id":8431424,
+        "ovtr:id":"32c8e5d5-398e-4bfb-bd1e-e6d9dd843865"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c8ad1598532355780e1a2ee651c92536",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225943213,
-    "wof:lastmodified":1566715267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qula Shar",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

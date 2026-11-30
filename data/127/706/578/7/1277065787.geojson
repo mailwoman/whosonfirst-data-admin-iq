@@ -27,6 +27,12 @@
     "lbl:bbox":"45.16333,34.66333,45.20333,34.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269790099836: \"6da89539-0868-44ba-81ac-28758c58fc46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90663
+        "gn:id":90663,
+        "ovtr:id":"6da89539-0868-44ba-81ac-28758c58fc46"
     },
     "wof:country":"IQ",
     "wof:geomhash":"fdfba959dbd1944f14532b0ba725a2df",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277065787,
-    "wof:lastmodified":1566714301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirr Qal'ah",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

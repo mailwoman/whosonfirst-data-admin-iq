@@ -27,6 +27,12 @@
     "lbl:bbox":"42.07869,36.24073,42.11869,36.28073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292646707787: \"4189b988-c7fb-48a7-ac12-7f7cb6f5109e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383560
+        "gn:id":383560,
+        "ovtr:id":"4189b988-c7fb-48a7-ac12-7f7cb6f5109e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f0f6b3884f9950e747185aa904d0ecdb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243437221,
-    "wof:lastmodified":1566715147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayhal",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

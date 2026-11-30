@@ -27,6 +27,12 @@
     "lbl:bbox":"43.28164,36.64094,43.32164,36.68094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605303315064: \"b7adcded-565c-4135-9939-f9772f66c987\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6999628
+        "gn:id":6999628,
+        "ovtr:id":"b7adcded-565c-4135-9939-f9772f66c987"
     },
     "wof:country":"IQ",
     "wof:geomhash":"9869332c9433b3745d39b31184dba6bc",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209689079,
-    "wof:lastmodified":1566714528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dushivan",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

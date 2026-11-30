@@ -27,6 +27,12 @@
     "lbl:bbox":"43.67668,35.85212,43.71668,35.89212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732118632206: \"dbb684b3-9e9e-4b02-a0fa-99ecbdb1b211\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94217
+        "gn:id":94217,
+        "ovtr:id":"dbb684b3-9e9e-4b02-a0fa-99ecbdb1b211"
     },
     "wof:country":"IQ",
     "wof:geomhash":"8af903400a619eb036de6c630528feba",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310193509,
-    "wof:lastmodified":1566714806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koze Panke",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

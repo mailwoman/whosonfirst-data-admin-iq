@@ -27,6 +27,12 @@
     "lbl:bbox":"44.78861,36.23647,44.82861,36.27647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708889106606: \"95a54708-b0fb-484c-b359-bf12b0760fbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":447038
+        "gn:id":447038,
+        "ovtr:id":"95a54708-b0fb-484c-b359-bf12b0760fbe"
     },
     "wof:country":"IQ",
     "wof:geomhash":"2e97694f73a76308a45ad366f68b2889",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209620027,
-    "wof:lastmodified":1566714469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Astrablan",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

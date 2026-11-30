@@ -27,6 +27,12 @@
     "lbl:bbox":"43.51794,36.65078,43.55794,36.69078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122710123593: \"56c08ea8-2824-4740-a097-345a840863f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98650
+        "gn:id":98650,
+        "ovtr:id":"56c08ea8-2824-4740-a097-345a840863f7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"dd64dfacaa0808cbe13953a7301823d1",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293662387,
-    "wof:lastmodified":1566714212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashkan",
     "wof:parent_id":421172365,
     "wof:placetype":"locality",

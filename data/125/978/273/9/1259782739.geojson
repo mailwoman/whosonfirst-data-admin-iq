@@ -27,6 +27,12 @@
     "lbl:bbox":"45.48249,35.39336,45.52249,35.43336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565916640153: \"b35c762b-f43b-4c65-8993-0eaa01a7383e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":384625
+        "gn:id":384625,
+        "ovtr:id":"b35c762b-f43b-4c65-8993-0eaa01a7383e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"34e124d8e1f308972cfa7daca3a302d8",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1259782739,
-    "wof:lastmodified":1566715194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamah Baram",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"45.02515,36.15488,45.06515,36.19488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497169620462: \"b4db1ce3-b0c1-4e22-91e7-98b49164317b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":94706
+        "gn:id":94706,
+        "ovtr:id":"b4db1ce3-b0c1-4e22-91e7-98b49164317b"
     },
     "wof:country":"IQ",
     "wof:geomhash":"d153c13ce667c67d7fe2b6f7dfb1310e",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226041777,
-    "wof:lastmodified":1566715331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kala Spi",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",

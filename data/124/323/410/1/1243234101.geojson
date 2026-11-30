@@ -27,6 +27,12 @@
     "lbl:bbox":"43.83069,36.80342,43.87069,36.84342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953941201648: \"62b8388f-eb4a-47ef-b1c2-80410c9de971\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8659338
+        "gn:id":8659338,
+        "ovtr:id":"62b8388f-eb4a-47ef-b1c2-80410c9de971"
     },
     "wof:country":"IQ",
     "wof:geomhash":"656bad53dfaa115c65b5a39f029f16ec",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243234101,
-    "wof:lastmodified":1566715049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Merga Rash",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

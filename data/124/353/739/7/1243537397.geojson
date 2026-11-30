@@ -27,6 +27,12 @@
     "lbl:bbox":"43.9407,36.78954,43.9807,36.82954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262714197790: \"e0de2a1e-9b62-49b9-b735-d2f082578bd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96511
+        "gn:id":96511,
+        "ovtr:id":"e0de2a1e-9b62-49b9-b735-d2f082578bd0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"691a61e2339da9e5b9423d4983013e9f",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1243537397,
-    "wof:lastmodified":1566714985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirbish",
     "wof:parent_id":421186463,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"45.55333,35.59472,45.59333,35.63472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644323746022: \"1c8edb3d-f93b-43e3-a02d-61eb283130f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96369
+        "gn:id":96369,
+        "ovtr:id":"1c8edb3d-f93b-43e3-a02d-61eb283130f3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"82c34d7d169f6ef2ef71287c2c57fbbc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292902661,
-    "wof:lastmodified":1566714243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurgader",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

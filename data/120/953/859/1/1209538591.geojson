@@ -27,6 +27,12 @@
     "lbl:bbox":"45.64968,35.73391,45.68968,35.77391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242865415150: \"257041d2-8526-4058-82d2-92e65d622718\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98654
+        "gn:id":98654,
+        "ovtr:id":"257041d2-8526-4058-82d2-92e65d622718"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c9d42748c2186aa3e641ebb81f8fe2a3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209538591,
-    "wof:lastmodified":1566714461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ash Baram",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

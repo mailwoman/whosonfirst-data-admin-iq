@@ -27,6 +27,12 @@
     "lbl:bbox":"45.43724,35.75661,45.47724,35.79661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152378605042: \"08909b3b-9097-4fcd-8af4-655a65f7f7e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90502
+        "gn:id":90502,
+        "ovtr:id":"08909b3b-9097-4fcd-8af4-655a65f7f7e2"
     },
     "wof:country":"IQ",
     "wof:geomhash":"15fdbaa80ac40b7e46618595b22fdcfb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243368519,
-    "wof:lastmodified":1566714979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surah Qalat",
     "wof:parent_id":1108562763,
     "wof:placetype":"locality",

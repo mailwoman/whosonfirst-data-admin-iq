@@ -27,6 +27,12 @@
     "lbl:bbox":"45.99803,31.70446,46.03803,31.74446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082244346764: \"f8eb3e6c-d434-416a-aac7-697bc304b814\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7025578
+        "gn:id":7025578,
+        "ovtr:id":"f8eb3e6c-d434-416a-aac7-697bc304b814"
     },
     "wof:country":"IQ",
     "wof:geomhash":"756c9c065f184ac6e64240a40a1643e6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209900567,
-    "wof:lastmodified":1566714486,
+    "wof:lastmodified":1796066469,
     "wof:name":"'Arab Shalagah",
     "wof:parent_id":1108562683,
     "wof:placetype":"locality",

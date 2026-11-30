@@ -27,6 +27,12 @@
     "lbl:bbox":"44.97395,34.03149,45.01395,34.07149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676022148137: \"4ad2b960-978f-4fde-8e88-b282488f8650\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6759379
+        "gn:id":6759379,
+        "ovtr:id":"4ad2b960-978f-4fde-8e88-b282488f8650"
     },
     "wof:country":"IQ",
     "wof:geomhash":"6c5ffc99f5c63f83d2a235eff1a18b01",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276645065,
-    "wof:lastmodified":1566714419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isma'il al Hadid",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

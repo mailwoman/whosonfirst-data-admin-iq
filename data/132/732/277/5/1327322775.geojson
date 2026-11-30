@@ -27,6 +27,12 @@
     "lbl:bbox":"44.93647,34.00237,44.97647,34.04237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936859655272: \"a489c655-628e-4f30-ab19-fa4f0a7e0be1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6759372
+        "gn:id":6759372,
+        "ovtr:id":"a489c655-628e-4f30-ab19-fa4f0a7e0be1"
     },
     "wof:country":"IQ",
     "wof:geomhash":"3b1c2f1c481c5cdb87ee6fb892c88102",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327322775,
-    "wof:lastmodified":1566713860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shafa` Raqq",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

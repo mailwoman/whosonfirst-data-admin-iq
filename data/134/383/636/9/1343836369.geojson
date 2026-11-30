@@ -27,6 +27,12 @@
     "lbl:bbox":"43.42627,35.65089,43.46627,35.69089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942871112809: \"13650bb4-83b7-4649-98b9-96b55ce3fe2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6804387
+        "gn:id":6804387,
+        "ovtr:id":"13650bb4-83b7-4649-98b9-96b55ce3fe2c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"49aef230daad0ce268286d71a40a579f",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343836369,
-    "wof:lastmodified":1566714001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Hushtir Laluk",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

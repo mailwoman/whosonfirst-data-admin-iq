@@ -27,6 +27,12 @@
     "lbl:bbox":"45.86264,35.32872,45.90264,35.36872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953795748284: \"72a3eb5a-a808-464a-a51b-b1ecf40a8b5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":95002
+        "gn:id":95002,
+        "ovtr:id":"72a3eb5a-a808-464a-a51b-b1ecf40a8b5c"
     },
     "wof:country":"IQ",
     "wof:geomhash":"127109a36294e3ab168d46c6c5beacae",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1310632573,
-    "wof:lastmodified":1667248032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kal Waran",
     "wof:parent_id":421183885,
     "wof:placetype":"locality",

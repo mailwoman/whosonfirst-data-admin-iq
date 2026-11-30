@@ -27,6 +27,12 @@
     "lbl:bbox":"44.70118,35.31319,44.74118,35.35319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674171711014: \"b750f2d9-3077-43c2-b7f3-6b807e8c19c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96290
+        "gn:id":96290,
+        "ovtr:id":"b750f2d9-3077-43c2-b7f3-6b807e8c19c6"
     },
     "wof:country":"IQ",
     "wof:geomhash":"70f105e49dc4897fe688df830c201135",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242757189,
-    "wof:lastmodified":1566715015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haftah Jashniyah",
     "wof:parent_id":1108562775,
     "wof:placetype":"locality",

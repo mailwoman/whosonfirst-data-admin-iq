@@ -27,6 +27,12 @@
     "lbl:bbox":"42.03843,36.242,42.07843,36.282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369601541961: \"6c950ae3-8731-40a1-a40f-ccf0b4289ba7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6786655
+        "gn:id":6786655,
+        "ovtr:id":"6c950ae3-8731-40a1-a40f-ccf0b4289ba7"
     },
     "wof:country":"IQ",
     "wof:geomhash":"1406930d1d77b2e59a64a42f12cb1711",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276316011,
-    "wof:lastmodified":1566714447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Husayniyat al Janubiyah",
     "wof:parent_id":421186449,
     "wof:placetype":"locality",

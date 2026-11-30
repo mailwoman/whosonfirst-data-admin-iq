@@ -27,6 +27,12 @@
     "lbl:bbox":"44.02539,35.57159,44.06539,35.61159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632447144112: \"54d8d41b-1dce-4745-9a8e-020742a64d98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":99930
+        "gn:id":99930,
+        "ovtr:id":"54d8d41b-1dce-4745-9a8e-020742a64d98"
     },
     "wof:country":"IQ",
     "wof:geomhash":"80699079191e8829c10c4651764c4f90",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310184481,
-    "wof:lastmodified":1566714786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu Khurjah",
     "wof:parent_id":1108562807,
     "wof:placetype":"locality",

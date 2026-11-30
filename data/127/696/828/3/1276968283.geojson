@@ -27,6 +27,12 @@
     "lbl:bbox":"45.36249,34.41123,45.40249,34.45123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754949045176: \"bdd16be3-37ff-409d-9ed6-9316c375e147\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6928331
+        "gn:id":6928331,
+        "ovtr:id":"bdd16be3-37ff-409d-9ed6-9316c375e147"
     },
     "wof:country":"IQ",
     "wof:geomhash":"518375822d65a5b3cebc28cde801760b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276968283,
-    "wof:lastmodified":1566714432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Ibil",
     "wof:parent_id":1108562651,
     "wof:placetype":"locality",

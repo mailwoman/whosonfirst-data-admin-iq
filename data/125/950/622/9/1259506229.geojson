@@ -27,6 +27,12 @@
     "lbl:bbox":"44.83407,35.05863,44.87407,35.09863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020144178628: \"230e28b2-cc24-40e5-932d-860a993a5c78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":98147
+        "gn:id":98147,
+        "ovtr:id":"230e28b2-cc24-40e5-932d-860a993a5c78"
     },
     "wof:country":"IQ",
     "wof:geomhash":"55f2aac4125df7c24bc550c0f342d98a",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259506229,
-    "wof:lastmodified":1566715208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaykh Hamid",
     "wof:parent_id":1108562745,
     "wof:placetype":"locality",

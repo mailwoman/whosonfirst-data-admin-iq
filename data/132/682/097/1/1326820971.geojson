@@ -27,6 +27,12 @@
     "lbl:bbox":"43.10262,37.0979,43.14262,37.1379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760309092761: \"0ff6574f-daf6-4eea-bdc8-4c03d52f7ad0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":90431
+        "gn:id":90431,
+        "ovtr:id":"0ff6574f-daf6-4eea-bdc8-4c03d52f7ad0"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c8bf71e28b6ffba75d2ff8181b808231",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1326820971,
-    "wof:lastmodified":1566713865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahlawah",
     "wof:parent_id":421182249,
     "wof:placetype":"locality",

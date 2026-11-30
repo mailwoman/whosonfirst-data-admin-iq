@@ -27,6 +27,12 @@
     "lbl:bbox":"46.71983,30.94511,46.75983,30.98511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587613340174: \"ed6087b9-5432-4e9d-884f-ba85d33328b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":386740
+        "gn:id":386740,
+        "ovtr:id":"ed6087b9-5432-4e9d-884f-ba85d33328b4"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e9e1c8aad3b9ef6265b9f1c0f5d0828a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260380873,
-    "wof:lastmodified":1667247778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Jawwil",
     "wof:parent_id":1108562723,
     "wof:placetype":"locality",

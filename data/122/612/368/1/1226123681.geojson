@@ -27,6 +27,12 @@
     "lbl:bbox":"44.14327,35.9377,44.18327,35.9777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138240222610: \"b466287e-7149-47c2-a8e2-113e61ae7c03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":383738
+        "gn:id":383738,
+        "ovtr:id":"b466287e-7149-47c2-a8e2-113e61ae7c03"
     },
     "wof:country":"IQ",
     "wof:geomhash":"c48332943ba91c4f730957fb73ba6665",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1226123681,
-    "wof:lastmodified":1566715385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Kani Afandi",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

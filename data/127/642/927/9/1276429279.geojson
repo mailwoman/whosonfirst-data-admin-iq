@@ -27,6 +27,12 @@
     "lbl:bbox":"44.10138,35.95822,44.14138,35.99822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484071874885: \"1f0da149-282f-4350-90dc-105c07e37dd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96445
+        "gn:id":96445,
+        "ovtr:id":"1f0da149-282f-4350-90dc-105c07e37dd3"
     },
     "wof:country":"IQ",
     "wof:geomhash":"a15b8ed20469cb8cda1d8d3ed1928a83",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1276429279,
-    "wof:lastmodified":1566714335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumah Kurwi",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

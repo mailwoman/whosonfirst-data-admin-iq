@@ -27,6 +27,12 @@
     "lbl:bbox":"44.25654,36.84926,44.29654,36.88926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770584778716: \"8be4abff-e73b-44e7-a359-6e84c61dd5cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":89426
+        "gn:id":89426,
+        "ovtr:id":"8be4abff-e73b-44e7-a359-6e84c61dd5cf"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f1dca623c3fe0e60d5b7044d7783503a",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1293079209,
-    "wof:lastmodified":1566714130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jajuk",
     "wof:parent_id":1108562747,
     "wof:placetype":"locality",

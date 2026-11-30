@@ -27,6 +27,12 @@
     "lbl:bbox":"43.48875,35.46293,43.52875,35.50293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407093763263: \"df3e574a-33f6-423d-9378-9ba644267d8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":390166
+        "gn:id":390166,
+        "ovtr:id":"df3e574a-33f6-423d-9378-9ba644267d8e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"ca212f9d33d0ed27b11ea6e7bd6665ad",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277165327,
-    "wof:lastmodified":1566714449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaryat Shinawah",
     "wof:parent_id":1108562779,
     "wof:placetype":"locality",

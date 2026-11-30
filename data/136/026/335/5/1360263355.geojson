@@ -27,6 +27,12 @@
     "lbl:bbox":"44.25251,36.50123,44.29251,36.54123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908423091392: \"58ca9232-7b70-4f82-a5a3-b0e65d4dd633\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8665222
+        "gn:id":8665222,
+        "ovtr:id":"58ca9232-7b70-4f82-a5a3-b0e65d4dd633"
     },
     "wof:country":"IQ",
     "wof:geomhash":"0f24ae1cf9d360275678b733d1f9bc65",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360263355,
-    "wof:lastmodified":1566714896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tenge Bir",
     "wof:parent_id":1108562757,
     "wof:placetype":"locality",

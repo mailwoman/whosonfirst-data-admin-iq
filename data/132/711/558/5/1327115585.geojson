@@ -27,6 +27,12 @@
     "lbl:bbox":"44.39331,36.03512,44.43331,36.07512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512556274630: \"70b143d3-56f0-4e5c-b7ad-e29194af645e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":91157
+        "gn:id":91157,
+        "ovtr:id":"70b143d3-56f0-4e5c-b7ad-e29194af645e"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b57fd1a29168613426373bf2a05ba2dd",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327115585,
-    "wof:lastmodified":1566713924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaxe Pske",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

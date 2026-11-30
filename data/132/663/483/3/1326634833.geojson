@@ -27,6 +27,12 @@
     "lbl:bbox":"45.32836,35.37613,45.36836,35.41613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424898562647: \"ef63f074-4716-45e0-b496-45efa8c6de5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":96659
+        "gn:id":96659,
+        "ovtr:id":"ef63f074-4716-45e0-b496-45efa8c6de5f"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7535d66888b5890050d858f490a91455",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1326634833,
-    "wof:lastmodified":1566713895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahrazik",
     "wof:parent_id":1108562761,
     "wof:placetype":"locality",

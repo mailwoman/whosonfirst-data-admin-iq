@@ -27,6 +27,12 @@
     "lbl:bbox":"45.13735,36.21324,45.17735,36.25324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377793503069: \"8925d7d8-977f-4ba6-ac82-507608ec3e80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8429870
+        "gn:id":8429870,
+        "ovtr:id":"8925d7d8-977f-4ba6-ac82-507608ec3e80"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cf907210b7b684efca9f5e9ebf61858d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225943211,
-    "wof:lastmodified":1566715267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gird Qezwan",
     "wof:parent_id":1108562753,
     "wof:placetype":"locality",

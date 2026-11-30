@@ -27,6 +27,12 @@
     "lbl:bbox":"44.03972,36.10062,44.07972,36.14062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386932230547: \"bc244c30-3b82-4ce6-bfa2-697d08a8b8a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446185
+        "gn:id":446185,
+        "ovtr:id":"bc244c30-3b82-4ce6-bfa2-697d08a8b8a8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"b4d519faaadac919839bfbcb34cc3a94",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1209904375,
-    "wof:lastmodified":1566714484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dare Tu",
     "wof:parent_id":421200817,
     "wof:placetype":"locality",

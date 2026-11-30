@@ -27,6 +27,12 @@
     "lbl:bbox":"44.70441,36.67052,44.74441,36.71052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506812041671: \"8aa9c063-aa9e-4605-8227-0525b4e3cbda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470918
+        "gn:id":8470918,
+        "ovtr:id":"8aa9c063-aa9e-4605-8227-0525b4e3cbda"
     },
     "wof:country":"IQ",
     "wof:geomhash":"bd92e3618f1f8c384e0596ae9e74ddc2",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360165807,
-    "wof:lastmodified":1566714882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shiwe Chinar",
     "wof:parent_id":1108562749,
     "wof:placetype":"locality",

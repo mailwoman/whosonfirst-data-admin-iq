@@ -27,6 +27,12 @@
     "lbl:bbox":"44.61832,36.07759,44.65832,36.11759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554622469871: \"688676c5-4777-4bd3-83ba-99bdd6e25f8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446166
+        "gn:id":446166,
+        "ovtr:id":"688676c5-4777-4bd3-83ba-99bdd6e25f8d"
     },
     "wof:country":"IQ",
     "wof:geomhash":"cdb2f2dfd6432436aa9a7ef49ae05a64",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259370867,
-    "wof:lastmodified":1566715168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heme Bayzan",
     "wof:parent_id":890445493,
     "wof:placetype":"locality",

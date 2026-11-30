@@ -27,6 +27,12 @@
     "lbl:bbox":"42.8793,36.21464,42.9193,36.25464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279876338361: \"7c16ae0d-7602-44fb-ba0f-fe0f0065b977\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":384857
+        "gn:id":384857,
+        "ovtr:id":"7c16ae0d-7602-44fb-ba0f-fe0f0065b977"
     },
     "wof:country":"IQ",
     "wof:geomhash":"7b1234bfc75872050c3674d7f243c25c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209397751,
-    "wof:lastmodified":1566714472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umm al 'Izam",
     "wof:parent_id":85632191,
     "wof:placetype":"locality",

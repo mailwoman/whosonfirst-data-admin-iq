@@ -27,6 +27,12 @@
     "lbl:bbox":"45.08048,34.55058,45.12048,34.59058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507295048251: \"1a304ab7-5e47-4a18-851b-cb167e95eba8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92775
+        "gn:id":92775,
+        "ovtr:id":"1a304ab7-5e47-4a18-851b-cb167e95eba8"
     },
     "wof:country":"IQ",
     "wof:geomhash":"e6227c4edf1ca6bf4ac77570133c4e02",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260374227,
-    "wof:lastmodified":1566714677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Birah Faqirah",
     "wof:parent_id":1108562653,
     "wof:placetype":"locality",

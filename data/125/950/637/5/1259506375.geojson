@@ -27,6 +27,12 @@
     "lbl:bbox":"45.00875,36.08469,45.04875,36.12469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594634592004: \"285dd49f-64cd-433b-a7cf-3ce32a7d8574\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":92406
+        "gn:id":92406,
+        "ovtr:id":"285dd49f-64cd-433b-a7cf-3ce32a7d8574"
     },
     "wof:country":"IQ",
     "wof:geomhash":"f35b7b7b513381a08c5e4c6875e48a4c",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1259506375,
-    "wof:lastmodified":1566715209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarah Tabbah",
     "wof:parent_id":1108562759,
     "wof:placetype":"locality",
